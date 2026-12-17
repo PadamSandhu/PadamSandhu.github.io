@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Padamjit (Padam) Sandhu</title>
+  <meta name="description" content="Padamjit (Padam) Sandhu — Staff Software Engineer in Chicago working on fraud prevention UX, AI-assisted engineering, and verified interfaces.">
+  <style>
+    :root {
+      --bg-light: #ffffff;
+      --bg-dark: #0f172a;
+      --surface-light: #f8fafc;
+      --surface-dark: #1e293b;
+      --text-light: #0f172a;
+      --text-dark: #f1f5f9;
+      --muted-light: #475569;
+      --muted-dark: #94a3b8;
+      --border-light: #e2e8f0;
+      --border-dark: #334155;
+      --accent-light: #1d4ed8;
+      --accent-dark: #60a5fa;
+
+      --bg: var(--bg-light);
+      --surface: var(--surface-light);
+      --text: var(--text-light);
+      --muted: var(--muted-light);
+      --border: var(--border-light);
+      --accent: var(--accent-light);
+
+      color-scheme: light dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: var(--bg-dark);
+        --surface: var(--surface-dark);
+        --text: var(--text-dark);
+        --muted: var(--muted-dark);
+        --border: var(--border-dark);
+        --accent: var(--accent-dark);
+      }
+    }
+
+    @supports (color: light-dark(white, black)) {
+      :root {
+        --bg: light-dark(var(--bg-light), var(--bg-dark));
+        --surface: light-dark(var(--surface-light), var(--surface-dark));
+        --text: light-dark(var(--text-light), var(--text-dark));
+        --muted: light-dark(var(--muted-light), var(--muted-dark));
+        --border: light-dark(var(--border-light), var(--border-dark));
+        --accent: light-dark(var(--accent-light), var(--accent-dark));
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 0.18em;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (max-width: 560px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .avatar {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: clamp(1.55rem, 2.8vw, 2rem);
+      line-height: 1.2;
+      margin: 0 0 0.3rem;
+    }
+
+    .role {
+      margin: 0 0 0.7rem;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    nav.links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1rem;
+      font-size: 0.92rem;
+    }
+
+    section {
+      margin-top: 2.25rem;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      margin: 0 0 0.85rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 0.9rem;
+    }
+
+    ul.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    ul.items li {
+      padding: 0.55rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul.items li:last-child {
+      border-bottom: none;
+    }
+
+    .meta {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 0.15rem;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img
+        class="avatar"
+        src="./padamjit-sandhu-headshot.jpg"
+        alt="Padamjit (Padam) Sandhu"
+        width="112"
+        height="112"
+        fetchpriority="high"
+      >
+      <div>
+        <h1>Padamjit (Padam) Sandhu</h1>
+        <p class="role">Staff Software Engineer, PayPal · Chicago, Illinois</p>
+        <nav class="links" aria-label="Profiles and contact">
+          <a href="https://github.com/PadamSandhu">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=9B-q3vkAAAAJ">Google Scholar</a>
+          <a href="https://orcid.org/0009-0007-1494-9638">ORCID</a>
+          <a href="https://www.linkedin.com/in/sandhp7">LinkedIn</a>
+          <a href="https://x.com/sandhp7">X</a>
+          <a href="mailto:sandhp7@gmail.com">Email</a>
+        </nav>
+      </div>
+    </header>
+
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>I'm currently a Staff Software Engineer at PayPal in the greater Chicago area. I spend most of my time working on fraud-prevention and risk-management user interfaces, and on developer tools that help AI coding agents build verified UIs safely. Prior to joining PayPal, I developed websites and payment solutions for RBC, Scotiabank, Bell, AIR MILES, and Walmart in Canada after earning a B.Eng. from McMaster University. Outside of work, I publish papers on automated code generation and UI verification, review technical books, and participate in open identity standards groups. Views expressed and projects described here are my own.</p>
+    </section>
+
+    <section aria-labelledby="research">
+      <h2 id="research">Research</h2>
+      <ul class="items">
+        <li>
+          <a href="https://doi.org/10.1109/idciot67589.2026.11455819">Benchmarking Large Language Models for Automated Code Changes: A Systematic Review</a>
+          <span class="meta">Padamjit Sandhu et al. · IEEE IDCIoT 2026</span>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1109/iccces62661.2026.11436626">A Review of Screenshot-to-Code Generation Systems</a>
+          <span class="meta">Padamjit Sandhu et al. · IEEE ICCCES 2026</span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="writing">
+      <h2 id="writing">Writing &amp; Interviews</h2>
+      <ul class="items">
+        <li>
+          <a href="https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/">A week to staging: modernizing a legacy application with a coordinated agent workflow</a>
+          <span class="meta">PayPal Developer Blog · Dec 2026</span>
+        </li>
+        <li>
+          <a href="https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948">Consent screens for AI agents</a>
+          <span class="meta">Bootcamp · Dec 2026</span>
+        </li>
+        <li>
+          <a href="https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/">Stop Giving AI More Documentation. Give It an API.</a>
+          <span class="meta">PayPal Developer Blog · Jul 2026</span>
+        </li>
+        <li>
+          <a href="https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/">Why seamless payments are critical to unattended retail's future</a>
+          <span class="meta">Interview · Kiosk Marketplace &amp; Vending Times · Nov 2026</span>
+        </li>
+        <li>
+          <a href="https://bestaiso.com/prepare-for-ai-shopping-agents">25+ Ways Websites Can Prepare for AI Shopping Agents</a>
+          <span class="meta">Contributor quote · Best AISO · Dec 2026</span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="opensource">
+      <h2 id="opensource">Open Source</h2>
+      <ul class="items">
+        <li>
+          <a href="https://github.com/PadamSandhu/fintech-agent-skills">fintech-agent-skills</a>
+          <span class="meta">MIT-licensed agent skills and prompts for payments, fraud checks, scoped AI agent consent, and verified React/TypeScript UI.</span>
+        </li>
+        <li>
+          <a href="https://github.com/PadamSandhu/PeekaBoo">PeekaBoo</a>
+          <span class="meta">Reproducible Docker and k6 HTTP framework benchmark across Fastify, Gin, Axum, and Spring Boot.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="reviewing">
+      <h2 id="reviewing">Reviewing &amp; Standards</h2>
+      <ul class="items">
+        <li>
+          Technical Book Reviewer
+          <span class="meta"><em>Pro Next.js</em> (Apress / Springer Nature) · <em>Full-Stack Next.js Development</em> (Apress) · <em>Ultimate React Native for Cross Platform App Development</em> (OrangeAVA)</span>
+        </li>
+        <li>
+          Peer Review &amp; Working Groups
+          <span class="meta">Reviewer for ACM Web Conference (WWW) 2027 and Elsevier's <em>Engineering Applications of Artificial Intelligence</em>; contributor to OpenID AAuth and Kantara UMA working groups.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>The best way to reach me for research, reviewing, speaking, or technical discussions is <a href="mailto:sandhp7@gmail.com">sandhp7@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      Padamjit (Padam) Sandhu · Views expressed here are my own.
+    </footer>
+  </main>
+</body>
+</html>
