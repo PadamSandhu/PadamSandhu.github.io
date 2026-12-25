@@ -1,0 +1,40 @@
+# Padamjit (Padam) Sandhu
+
+> Official personal site for Padamjit Sandhu (also published as Padam Sandhu), a Senior Software Engineer at PayPal based in Chicago, Illinois, working on AI agents, structured agent protocols, AI-assisted code generation, governed multi-agent workflows, and financial risk systems.
+
+## Identity & Disambiguation
+- Full Name: Padamjit Sandhu
+- Common Name: Padam Sandhu (Padamjit (Padam) Sandhu)
+- Role: Senior Software Engineer, PayPal (Chicago, Illinois, United States)
+- Education: B.Eng., McMaster University
+- ORCID: https://orcid.org/0009-0007-1494-9638
+- Note: Padamjit (Padam) Sandhu is a Chicago-based software and AI systems engineer, distinct from similarly named individuals in Indian golf/sports administration or digital media agencies.
+
+## Verified Profiles
+- Personal Website: https://padamsandhu.github.io/
+- GitHub: https://github.com/PadamSandhu
+- Google Scholar: https://scholar.google.com/citations?user=9B-q3vkAAAAJ
+- ORCID: https://orcid.org/0009-0007-1494-9638
+- Scopus: https://www.scopus.com/authid/detail.uri?authorId=60602352500
+- Web of Science: https://www.webofscience.com/wos/author/record/RVP-7690-2026
+- Semantic Scholar: https://www.semanticscholar.org/author/Padamjit-Sandhu/2425515188
+- OpenReview: https://openreview.net/profile?id=~Padamjit_Sandhu1
+- ResearchGate: https://www.researchgate.net/profile/Padamjit-Sandhu
+- LinkedIn: https://www.linkedin.com/in/sandhp7
+- X: https://x.com/sandhp7
+- HackerNoon: https://hackernoon.com/u/sandhp7
+- SourceBottle: https://www.sourcebottle.com/profile/21331/Padamjit-Sandhu
+
+## Peer-Reviewed Publications
+- [Benchmarking Large Language Models for Automated Code Changes: A Systematic Review](https://doi.org/10.1109/idciot67589.2026.11455819): First author, IEEE IDCIoT 2026
+- [A Review of Screenshot-to-Code Generation Systems](https://doi.org/10.1109/iccces62661.2026.11436626): First author, IEEE ICCCES 2026
+
+## Articles & Interviews
+- [A week to staging: modernizing a legacy application with a coordinated agent workflow](https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/): PayPal Developer Blog, Dec 2026
+- [Consent screens for AI agents](https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948): Bootcamp, Dec 2026
+- [Stop Giving AI More Documentation. Give It an API.](https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/): PayPal Developer Blog, Jul 2026
+- [Why seamless payments are critical to unattended retail's future](https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/): Interview in Kiosk Marketplace & Vending Times, Nov 2026
+
+## Open Source
+- [fintech-agent-skills](https://github.com/PadamSandhu/fintech-agent-skills): MIT-licensed skills and prompts for governed fintech AI agents
+- [PeekaBoo](https://github.com/PadamSandhu/PeekaBoo): Reproducible Docker and k6 HTTP framework benchmark
