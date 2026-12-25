@@ -2,6 +2,12 @@
 
 > Official personal site for Padamjit Sandhu (also published as Padam Sandhu), a Senior Software Engineer at PayPal based in Chicago, Illinois, working on AI agents, structured agent protocols, AI-assisted code generation, governed multi-agent workflows, and financial risk systems.
 
+## Site Pages
+- [Home](https://padamsandhu.github.io/): Overview, contact, and primary links
+- [About](https://padamsandhu.github.io/about.html): Full biography, career timeline, education, name disambiguation, and verified profiles
+- [Projects](https://padamsandhu.github.io/projects.html): Flagship open-source repositories on GitHub
+- [Research](https://padamsandhu.github.io/research.html): Peer-reviewed IEEE conference papers, technical writing, press interviews, book reviews, peer review, and standards work
+
 ## Identity & Disambiguation
 - Full Name: Padamjit Sandhu
 - Common Name: Padam Sandhu (Padamjit (Padam) Sandhu)
@@ -38,5 +44,9 @@
 - [Why seamless payments are critical to unattended retail's future](https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/): Interview in Kiosk Marketplace & Vending Times, Nov 2026
 
 ## Open Source
-- [fintech-agent-skills](https://github.com/PadamSandhu/fintech-agent-skills): MIT-licensed skills and prompts for governed fintech AI agents
-- [PeekaBoo](https://github.com/PadamSandhu/PeekaBoo): Reproducible Docker and k6 HTTP framework benchmark
+- [fintech-agent-skills](https://github.com/PadamSandhu/fintech-agent-skills): Agent skills and practical prompts for fintech payments, fraud checks, AI agent consent, and verified React UI.
+- [agentgate](https://github.com/PadamSandhu/agentgate): Hono HTTP proxy and Next.js UI for gating AI agent tool calls with HMAC-chained Macaroon tokens and SQLite approval queues.
+- [promptshield](https://github.com/PadamSandhu/promptshield): Go HTTP service and React UI for checking untrusted agent inputs and model responses for hidden Unicode, nested encodings, and canary leaks.
+- [domsketch](https://github.com/PadamSandhu/domsketch): Turns 2D wireframe boxes or annotated SVG files into React and Tailwind CSS components, with IoU and reading-order checks.
+- [riskgraph](https://github.com/PadamSandhu/riskgraph): Fastify backend and Next.js UI for scoring payment events across accounts that share cards, devices, IP subnets, or email domains.
+- [PeekaBoo](https://github.com/PadamSandhu/PeekaBoo): Reproducible Docker and k6 HTTP framework benchmark across Fastify, Gin, Axum, and Spring Boot ([live report](https://padamsandhu.github.io/PeekaBoo/)).
