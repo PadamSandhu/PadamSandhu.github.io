@@ -108,6 +108,12 @@ a:hover {
   top: 0.75rem;
 }
 
+@media (prefers-color-scheme: dark) {
+  .skip-link {
+    color: #0D1117;
+  }
+}
+
 /* Sticky Navigation */
 .site-header {
   position: sticky;
@@ -505,13 +511,15 @@ p:last-child {
 
 .ledger-title a {
   color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 .ledger-title a:hover {
   color: var(--accent);
-  border-bottom-color: var(--accent);
+  text-decoration-color: var(--accent);
 }
 
 .ledger-desc {
@@ -721,7 +729,21 @@ p:last-child {
   }
 }
 
-@media (max-width: 680px) {
+@media (max-width: 640px) {
+  .site-header {
+    position: static;
+  }
+
+  .site-nav a,
+  .media-download,
+  .download-link,
+  .btn-primary,
+  .btn-secondary {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
   .nav-inner {
     padding: 0.55rem 1.1rem;
     gap: 0.35rem 1rem;

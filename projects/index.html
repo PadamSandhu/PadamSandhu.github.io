@@ -5,28 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Open Source Projects | Padamjit (Padam) Sandhu</title>
-  <meta name="description" content="Open-source repositories by Padamjit (Padam) Sandhu covering AI agent authorization, prompt security, wireframe-to-code compilation, payment ledgers, fraud risk graphs, and benchmarking.">
+  <meta name="description" content="Open-source repositories by Padamjit (Padam) Sandhu covering AI agent authorization, prompt security, wireframe-to-code, ledgers, and benchmarks.">
   <meta name="author" content="Padamjit (Padam) Sandhu">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://padamjitsandhu.com/projects/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="alternate" type="application/atom+xml" title="Padamjit (Padam) Sandhu" href="https://padamjitsandhu.com/feed.xml">
 
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Open Source Projects | Padamjit (Padam) Sandhu">
-  <meta property="og:description" content="Open-source repositories by Padamjit (Padam) Sandhu covering AI agent authorization, prompt security, wireframe-to-code compilation, payment ledgers, fraud risk graphs, and benchmarking.">
+  <meta property="og:description" content="Open-source repositories by Padamjit (Padam) Sandhu covering AI agent authorization, prompt security, wireframe-to-code, ledgers, and benchmarks.">
   <meta property="og:url" content="https://padamjitsandhu.com/projects/">
   <meta property="og:site_name" content="Padamjit (Padam) Sandhu">
   <meta property="og:image" content="https://padamjitsandhu.com/padamjit-sandhu-blazer-headshot.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="1600">
   <meta property="og:image:alt" content="Padamjit (Padam) Sandhu, Senior Software Engineer in Chicago">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@sandhp7">
   <meta name="twitter:creator" content="@sandhp7">
   <meta name="twitter:title" content="Open Source Projects | Padamjit (Padam) Sandhu">
-  <meta name="twitter:description" content="Open-source repositories by Padamjit (Padam) Sandhu covering AI agent authorization, prompt security, wireframe-to-code compilation, payment ledgers, fraud risk graphs, and benchmarking.">
+  <meta name="twitter:description" content="Open-source repositories by Padamjit (Padam) Sandhu covering AI agent authorization, prompt security, wireframe-to-code, ledgers, and benchmarks.">
   <meta name="twitter:image" content="https://padamjitsandhu.com/padamjit-sandhu-blazer-headshot.jpg">
+  <meta name="twitter:image:alt" content="Padamjit (Padam) Sandhu, Senior Software Engineer in Chicago">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -58,8 +65,8 @@
         "@id": "https://padamjitsandhu.com/projects/#collectionpage",
         "url": "https://padamjitsandhu.com/projects/",
         "name": "Open Source Projects | Padamjit (Padam) Sandhu",
-        "dateCreated": "2026-12-25",
-        "dateModified": "2026-12-25",
+        "dateCreated": "2026-12-25T18:43:00-06:00",
+        "dateModified": "2026-12-25T19:05:00-06:00",
         "isPartOf": {
           "@id": "https://padamjitsandhu.com/#website"
         },
@@ -178,7 +185,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "ledgerflow",
-              "description": "Double-entry bookkeeping and payments (as an idempotent FSM). Next.js App Router, TypeScript, Drizzle.",
+              "description": "Double-entry bookkeeping and payments as an idempotent FSM in Next.js App Router, TypeScript, and Drizzle.",
               "codeRepository": "https://github.com/PadamSandhu/ledgerflow",
               "url": "https://github.com/PadamSandhu/ledgerflow",
               "programmingLanguage": "TypeScript",
@@ -193,7 +200,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "flowcanvas",
-              "description": "Run DAGs where steps may require manual approval. Define step inputs/outputs using Zod, stream SSE logs, and replay with fixtures.",
+              "description": "Run DAGs where steps may require manual approval, with Zod schemas, SSE logs, and fixture replay.",
               "codeRepository": "https://github.com/PadamSandhu/flowcanvas",
               "url": "https://github.com/PadamSandhu/flowcanvas",
               "programmingLanguage": "TypeScript",
@@ -223,7 +230,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "traceglass",
-              "description": "Waterfall of local OpenTelemetry traces (over OTLP/HTTP), detect N+1 SQL queries, view associated logs. Go and React.",
+              "description": "Waterfall of local OpenTelemetry traces over OTLP/HTTP, N+1 SQL detection, and log viewer in Go and React.",
               "codeRepository": "https://github.com/PadamSandhu/traceglass",
               "url": "https://github.com/PadamSandhu/traceglass",
               "programmingLanguage": "Go",
@@ -238,7 +245,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "hookrelay",
-              "description": "Sign (HMAC-SHA256) and send webhooks, retry, DLQ. Next.js and tRPC to view and replay individual payloads.",
+              "description": "HMAC-SHA256 webhook signing, retries, dead-letter queue, and payload replay in Next.js and tRPC.",
               "codeRepository": "https://github.com/PadamSandhu/hookrelay",
               "url": "https://github.com/PadamSandhu/hookrelay",
               "programmingLanguage": "TypeScript",
@@ -253,7 +260,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "querypulse",
-              "description": "Inspect SQL execution plans; suggest composite indexes; detect changes to database schema. FastAPI and React.",
+              "description": "SQL execution plan inspection, composite index suggestions, and schema change detection in FastAPI and React.",
               "codeRepository": "https://github.com/PadamSandhu/querypulse",
               "url": "https://github.com/PadamSandhu/querypulse",
               "programmingLanguage": "Python",
@@ -298,7 +305,7 @@
     <header class="page-header">
       <h1>Open-source projects</h1>
       <p class="page-lead">Padamjit (Padam) Sandhu. <a href="https://github.com/PadamSandhu" rel="me">github.com/PadamSandhu</a></p>
-      <p class="page-overview">All are hosted as public repositories under @PadamSandhu. Topics covered include authorizing AI agents to use various tools; inspecting and acting on prompt inputs; converting wireframes to React code; double entry book-keeping; visualizing fraud risk; orchestrating workflows; benchmarking web frameworks; and viewing local OpenTelemetry traces. All of these are side projects, done in my spare time and unrelated to my employment with PayPal.</p>
+      <p class="page-overview">All are hosted as public repositories under @PadamSandhu. Topics covered include authorizing AI agents to use tools, inspecting prompt inputs, converting wireframes to React code, double-entry bookkeeping, and visualizing fraud risk. Other repositories deal with orchestrating workflows, benchmarking web frameworks, and viewing local OpenTelemetry traces. All of these are independent personal projects built outside my work at PayPal.</p>
     </header>
 
     <section class="section" aria-labelledby="agents-fintech">
@@ -345,14 +352,14 @@
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/ledgerflow">ledgerflow</a></span>
-            <p class="ledger-desc">Double-entry bookkeeping and payments (as an idempotent FSM). Next.js App Router, TypeScript, Drizzle.</p>
+            <p class="ledger-desc">Double-entry bookkeeping and payments as an idempotent FSM in Next.js App Router, TypeScript, and Drizzle.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/flowcanvas">flowcanvas</a></span>
-            <p class="ledger-desc">Run DAGs where steps may require manual approval. Define step inputs/outputs using Zod, stream SSE logs, and replay with fixtures.</p>
+            <p class="ledger-desc">Run DAGs where steps may require manual approval, with Zod schemas, SSE logs, and fixture replay.</p>
           </div>
         </li>
       </ul>
@@ -378,21 +385,21 @@
           <div class="ledger-key">Go</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/traceglass">traceglass</a></span>
-            <p class="ledger-desc">Waterfall of local OpenTelemetry traces (over OTLP/HTTP), detect N+1 SQL queries, view associated logs. Go and React.</p>
+            <p class="ledger-desc">Waterfall of local OpenTelemetry traces over OTLP/HTTP, N+1 SQL detection, and log viewer in Go and React.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/hookrelay">hookrelay</a></span>
-            <p class="ledger-desc">Sign (HMAC-SHA256) and send webhooks, retry, DLQ. Next.js and tRPC to view and replay individual payloads.</p>
+            <p class="ledger-desc">HMAC-SHA256 webhook signing, retries, dead-letter queue, and payload replay in Next.js and tRPC.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">Python</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/querypulse">querypulse</a></span>
-            <p class="ledger-desc">Inspect SQL execution plans; suggest composite indexes; detect changes to database schema. FastAPI and React.</p>
+            <p class="ledger-desc">SQL execution plan inspection, composite index suggestions, and schema change detection in FastAPI and React.</p>
           </div>
         </li>
       </ul>
@@ -401,7 +408,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>Padamjit (Padam) Sandhu. Views and repositories here are my own. Updated December 25, 2026.</div>
+      <div>Padamjit (Padam) Sandhu. Personal website; opinions expressed here are my own. Updated December 25, 2026.</div>
       <div class="footer-links">
         <a href="/feed.xml">Atom feed</a>
         <a href="/llms.txt">llms.txt</a>

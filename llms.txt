@@ -8,7 +8,7 @@
 - [Research](https://padamjitsandhu.com/research/): Peer-reviewed IEEE conference papers, book reviews, peer review and judging, open standards, and regulatory consultations
 - [Writing](https://padamjitsandhu.com/writing/): PayPal Developer Blog articles, Bootcamp essay, press interviews, commentary, and developer writing profiles
 - [Projects](https://padamjitsandhu.com/projects/): Flagship open-source repositories on GitHub
-- [Speaking & Press Kit](https://padamjitsandhu.com/speaking/): Speaking topics, ready-to-use bios, approved high-resolution photos, and booking details
+- [Speaking & Press Kit](https://padamjitsandhu.com/speaking/): Speaking topics, ready-to-use bios, approved photos, and booking details
 - [Atom Feed](https://padamjitsandhu.com/feed.xml): Syndicated feed of published papers, articles, and interviews
 
 ## Identity & Disambiguation
@@ -40,7 +40,6 @@
 - Hugging Face: https://huggingface.co/Padamsandhu
 - About.me: https://about.me/padamjitsandhu
 - Sessionize: https://sessionize.com/padamjit-sandhu
-- SourceBottle: https://www.sourcebottle.com/profile/21331/Padamjit-Sandhu
 
 ## Peer-Reviewed Publications
 - [Benchmarking Large Language Models for Automated Code Changes: A Systematic Review](https://doi.org/10.1109/idciot67589.2026.11455819): First author, IEEE IDCIoT 2026 (Feb 2026)
@@ -49,8 +48,8 @@
 ## Articles & Interviews
 - [A week to staging: modernizing a legacy application with a coordinated agent workflow](https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/): PayPal Developer Blog, Dec 2026
 - [Consent screens for AI agents](https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948): Bootcamp, Dec 2026
-- [25+ Ways Websites Can Prepare for AI Shopping Agents](https://bestaiso.com/prepare-for-ai-shopping-agents): Contributor quote, Best AISO, Dec 2026
 - [Why seamless payments are critical to unattended retail's future](https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/): Interview in Kiosk Marketplace & Vending Times, Nov 2026
+- [25+ Ways Websites Can Prepare for AI Shopping Agents](https://bestaiso.com/prepare-for-ai-shopping-agents): Contributor quote, Best AISO, Dec 2026
 - [Stop Giving AI More Documentation. Give It an API.](https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/): PayPal Developer Blog, Jul 2026
 
 ## Open Source
