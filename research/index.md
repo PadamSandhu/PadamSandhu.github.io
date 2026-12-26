@@ -3,8 +3,8 @@
 Canonical HTML: https://padamjitsandhu.com/research/
 
 ## Peer-Reviewed IEEE Conference Papers
-- Benchmarking Large Language Models for Automated Code Changes: A Systematic Review (IEEE IDCIoT 2026, Feb 2026) — https://doi.org/10.1109/idciot67589.2026.11455819
-- A Review of Screenshot-to-Code Generation Systems (IEEE ICCCES 2026, Jan 2026) — https://doi.org/10.1109/iccces62661.2026.11436626
+- Benchmarking Large Language Models for Automated Code Changes: A Systematic Review (IEEE IDCIoT 2026, Feb 2026): https://doi.org/10.1109/idciot67589.2026.11455819
+- A Review of Screenshot-to-Code Generation Systems (IEEE ICCCES 2026, Jan 2026): https://doi.org/10.1109/iccces62661.2026.11436626
 
 ## Reviewing, Judging, Standards & Policy
 - Technical book reviewer: Apress / Springer Nature (*Pro Next.js*, *Full-Stack Next.js Development*), OrangeAVA (*Ultimate React Native for Cross Platform App Development*).

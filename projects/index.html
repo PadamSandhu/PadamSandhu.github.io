@@ -113,7 +113,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "fintech-agent-skills",
-              "description": "Agent skills and practical prompts for fintech payments, fraud checks, AI agent consent, and verified React UI.",
+              "description": "A variety of useful skills for an AI agent acting in the payments and fraud prevention space, and associated prompts.",
               "codeRepository": "https://github.com/PadamSandhu/fintech-agent-skills",
               "url": "https://github.com/PadamSandhu/fintech-agent-skills",
               "programmingLanguage": "Python",
@@ -128,7 +128,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "agentgate",
-              "description": "Hono HTTP proxy and Next.js UI for gating AI agent tool calls with HMAC-chained Macaroon tokens and SQLite approval queues.",
+              "description": "Proxy written using Hono to allow selected tools to be invoked by an AI agent. Requests are authenticated using HMAC-chained Macaroons, and further authorized against entries in an SQLite database, via a Next.js front end.",
               "codeRepository": "https://github.com/PadamSandhu/agentgate",
               "url": "https://github.com/PadamSandhu/agentgate",
               "programmingLanguage": "TypeScript",
@@ -143,7 +143,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "promptshield",
-              "description": "Go HTTP service and React UI for checking untrusted agent inputs and model responses for hidden Unicode, nested encodings, and canary leaks.",
+              "description": "Go server and React front end to examine requests made of, and responses received from, an AI, to detect various undesirable characteristics, including invisible Unicode, multiple levels of encoding, and inclusion of canary values.",
               "codeRepository": "https://github.com/PadamSandhu/promptshield",
               "url": "https://github.com/PadamSandhu/promptshield",
               "programmingLanguage": "Go",
@@ -158,7 +158,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "domsketch",
-              "description": "Turns 2D wireframe boxes or annotated SVG files into React and Tailwind CSS components, with IoU and reading-order checks.",
+              "description": "Generates one or more React components, using Tailwind CSS, from a set of boxes and associated properties, or from an SVG. Various checks are performed on the generated components and compared to the input.",
               "codeRepository": "https://github.com/PadamSandhu/domsketch",
               "url": "https://github.com/PadamSandhu/domsketch",
               "programmingLanguage": "TypeScript",
@@ -173,7 +173,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "riskgraph",
-              "description": "Fastify backend and Next.js UI for scoring payment events across accounts that share cards, devices, IP subnets, or email domains.",
+              "description": "Identifies commonalities between payees and payers (shared payment cards, devices, IP address ranges, email domains), and calculates an overall risk score for a transaction. Written using Fastify and Next.js.",
               "codeRepository": "https://github.com/PadamSandhu/riskgraph",
               "url": "https://github.com/PadamSandhu/riskgraph",
               "programmingLanguage": "TypeScript",
@@ -188,7 +188,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "ledgerflow",
-              "description": "Double-entry bookkeeping and payments as an idempotent FSM in Next.js App Router, TypeScript, and Drizzle.",
+              "description": "Implements full double entry accounting, and various payment types, as a Finite State Machine. Written using Next.js App Router, TypeScript and Drizzle.",
               "codeRepository": "https://github.com/PadamSandhu/ledgerflow",
               "url": "https://github.com/PadamSandhu/ledgerflow",
               "programmingLanguage": "TypeScript",
@@ -203,7 +203,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "flowcanvas",
-              "description": "Run DAGs where steps may require manual approval, with Zod schemas, SSE logs, and fixture replay.",
+              "description": "Orchestrates a sequence (DAG) of operations, some of which may need to be approved by a human operator. Progress and results are logged via SSE, and the sequence can be re-run against previously saved inputs and expected outputs.",
               "codeRepository": "https://github.com/PadamSandhu/flowcanvas",
               "url": "https://github.com/PadamSandhu/flowcanvas",
               "programmingLanguage": "TypeScript",
@@ -218,7 +218,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "PeekaBoo",
-              "description": "Reproducible Docker and k6 HTTP framework benchmark across Fastify, Gin, Axum, and Spring Boot.",
+              "description": "Benchmarks a simple HTTP service implemented using Fastify, Gin, Axum and Spring Boot. Results are reproducible, as all dependencies are specified in a Dockerfile.",
               "codeRepository": "https://github.com/PadamSandhu/PeekaBoo",
               "url": "https://padamjitsandhu.com/PeekaBoo/",
               "programmingLanguage": "JavaScript",
@@ -233,7 +233,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "traceglass",
-              "description": "Waterfall of local OpenTelemetry traces over OTLP/HTTP, N+1 SQL detection, and log viewer in Go and React.",
+              "description": "Displays traces received via OTLP over HTTP. Can highlight queries likely to result in N+1 selects, and display associated logs. Written in Go and React.",
               "codeRepository": "https://github.com/PadamSandhu/traceglass",
               "url": "https://github.com/PadamSandhu/traceglass",
               "programmingLanguage": "Go",
@@ -248,7 +248,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "hookrelay",
-              "description": "HMAC-SHA256 webhook signing, retries, dead-letter queue, and payload replay in Next.js and tRPC.",
+              "description": "Signs incoming webhooks using HMAC with SHA-256, implements retries and dead lettering, and allows replay of previously received messages. Written using Next.js and tRPC.",
               "codeRepository": "https://github.com/PadamSandhu/hookrelay",
               "url": "https://github.com/PadamSandhu/hookrelay",
               "programmingLanguage": "TypeScript",
@@ -263,7 +263,7 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "querypulse",
-              "description": "SQL execution plan inspection, composite index suggestions, and schema change detection in FastAPI and React.",
+              "description": "Examines SQL execution plans to identify missing indexes, and detect changes to table schema. Written using FastAPI and React.",
               "codeRepository": "https://github.com/PadamSandhu/querypulse",
               "url": "https://github.com/PadamSandhu/querypulse",
               "programmingLanguage": "Python",
@@ -309,7 +309,7 @@
     <header class="page-header">
       <h1>Open-source projects</h1>
       <p class="page-lead">Padamjit (Padam) Sandhu. <a href="https://github.com/PadamSandhu" rel="me">github.com/PadamSandhu</a></p>
-      <p class="page-overview">All are hosted as public repositories under @PadamSandhu. Topics covered include authorizing AI agents to use tools, inspecting prompt inputs, converting wireframes to React code, double-entry bookkeeping, and visualizing fraud risk. Other repositories deal with orchestrating workflows, benchmarking web frameworks, and viewing local OpenTelemetry traces. All of these are independent personal projects built outside my work at PayPal.</p>
+      <p class="page-overview">Each is a public repo under my GitHub username, @PadamSandhu. They cover various areas, such as authorizing an AI agent to call out to various tools; examining and sanitizing prompts; generating React components from wireframes or SVGs; double entry accounting; identifying likely fraudulent transactions; and orchestrating sequences of tasks, some of which may require human intervention. I also have repos comparing performance of a number of web frameworks, and displaying traces generated locally using OpenTelemetry. None of these is related to, or uses, any code or other IP belonging to PayPal.</p>
     </header>
 
     <section class="section" aria-labelledby="agents-fintech">
@@ -321,49 +321,49 @@
           <div class="ledger-key">Python</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/fintech-agent-skills">fintech-agent-skills</a></span>
-            <p class="ledger-desc">Agent skills and practical prompts for fintech payments, fraud checks, AI agent consent, and verified React UI.</p>
+            <p class="ledger-desc">A variety of useful skills for an AI agent acting in the payments and fraud prevention space, and associated prompts.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/agentgate">agentgate</a></span>
-            <p class="ledger-desc">Hono HTTP proxy and Next.js UI for gating AI agent tool calls with HMAC-chained Macaroon tokens and SQLite approval queues.</p>
+            <p class="ledger-desc">Proxy written using Hono to allow selected tools to be invoked by an AI agent. Requests are authenticated using HMAC-chained Macaroons, and further authorized against entries in an SQLite database, via a Next.js front end.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">Go</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/promptshield">promptshield</a></span>
-            <p class="ledger-desc">Go HTTP service and React UI for checking untrusted agent inputs and model responses for hidden Unicode, nested encodings, and canary leaks.</p>
+            <p class="ledger-desc">Go server and React front end to examine requests made of, and responses received from, an AI, to detect various undesirable characteristics, including invisible Unicode, multiple levels of encoding, and inclusion of canary values.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/domsketch">domsketch</a></span>
-            <p class="ledger-desc">Turns 2D wireframe boxes or annotated SVG files into React and Tailwind CSS components, with IoU and reading-order checks.</p>
+            <p class="ledger-desc">Generates one or more React components, using Tailwind CSS, from a set of boxes and associated properties, or from an SVG. Various checks are performed on the generated components and compared to the input.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/riskgraph">riskgraph</a></span>
-            <p class="ledger-desc">Fastify backend and Next.js UI for scoring payment events across accounts that share cards, devices, IP subnets, or email domains.</p>
+            <p class="ledger-desc">Identifies commonalities between payees and payers (shared payment cards, devices, IP address ranges, email domains), and calculates an overall risk score for a transaction. Written using Fastify and Next.js.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/ledgerflow">ledgerflow</a></span>
-            <p class="ledger-desc">Double-entry bookkeeping and payments as an idempotent FSM in Next.js App Router, TypeScript, and Drizzle.</p>
+            <p class="ledger-desc">Implements full double entry accounting, and various payment types, as a Finite State Machine. Written using Next.js App Router, TypeScript and Drizzle.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/flowcanvas">flowcanvas</a></span>
-            <p class="ledger-desc">Run DAGs where steps may require manual approval, with Zod schemas, SSE logs, and fixture replay.</p>
+            <p class="ledger-desc">Orchestrates a sequence (DAG) of operations, some of which may need to be approved by a human operator. Progress and results are logged via SSE, and the sequence can be re-run against previously saved inputs and expected outputs.</p>
           </div>
         </li>
       </ul>
@@ -378,7 +378,7 @@
           <div class="ledger-key">JavaScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/PeekaBoo">PeekaBoo</a></span>
-            <p class="ledger-desc">Reproducible Docker and k6 HTTP framework benchmark across Fastify, Gin, Axum, and Spring Boot.</p>
+            <p class="ledger-desc">Benchmarks a simple HTTP service implemented using Fastify, Gin, Axum and Spring Boot. Results are reproducible, as all dependencies are specified in a Dockerfile.</p>
             <div class="ledger-links">
               <a href="https://padamjitsandhu.com/PeekaBoo/">Live benchmark report</a>
               <a href="https://github.com/PadamSandhu/PeekaBoo">GitHub repository</a>
@@ -389,21 +389,21 @@
           <div class="ledger-key">Go</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/traceglass">traceglass</a></span>
-            <p class="ledger-desc">Waterfall of local OpenTelemetry traces over OTLP/HTTP, N+1 SQL detection, and log viewer in Go and React.</p>
+            <p class="ledger-desc">Displays traces received via OTLP over HTTP. Can highlight queries likely to result in N+1 selects, and display associated logs. Written in Go and React.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">TypeScript</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/hookrelay">hookrelay</a></span>
-            <p class="ledger-desc">HMAC-SHA256 webhook signing, retries, dead-letter queue, and payload replay in Next.js and tRPC.</p>
+            <p class="ledger-desc">Signs incoming webhooks using HMAC with SHA-256, implements retries and dead lettering, and allows replay of previously received messages. Written using Next.js and tRPC.</p>
           </div>
         </li>
         <li class="ledger-row">
           <div class="ledger-key">Python</div>
           <div class="ledger-body">
             <span class="ledger-title"><a href="https://github.com/PadamSandhu/querypulse">querypulse</a></span>
-            <p class="ledger-desc">SQL execution plan inspection, composite index suggestions, and schema change detection in FastAPI and React.</p>
+            <p class="ledger-desc">Examines SQL execution plans to identify missing indexes, and detect changes to table schema. Written using FastAPI and React.</p>
           </div>
         </li>
       </ul>
