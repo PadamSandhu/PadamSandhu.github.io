@@ -5,12 +5,21 @@
   <id>https://padamjitsandhu.com/</id>
   <link href="https://padamjitsandhu.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://padamjitsandhu.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-26T01:05:00Z</updated>
+  <updated>2026-12-26T04:10:00Z</updated>
   <author>
     <name>Padamjit (Padam) Sandhu</name>
     <uri>https://padamjitsandhu.com/</uri>
     <email>sandhp7@gmail.com</email>
   </author>
+
+  <entry>
+    <title>Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</title>
+    <id>https://www.youtube.com/watch?v=4GIIrS60ZJ8</id>
+    <link href="https://www.youtube.com/watch?v=4GIIrS60ZJ8" rel="alternate" type="text/html"/>
+    <published>2026-12-26T03:51:00Z</published>
+    <updated>2026-12-26T03:51:00Z</updated>
+    <summary>Four-minute engineering video explaining why long Markdown docs cause AI coding agents to hallucinate props and how a scoped Model Context Protocol (MCP) server over live TypeScript types and JSON rules fixes it.</summary>
+  </entry>
 
   <entry>
     <title>A week to staging: modernizing a legacy application with a coordinated agent workflow</title>
