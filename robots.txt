@@ -2,7 +2,7 @@
 # Padamjit (Padam) Sandhu welcomes search indexing, AI search citations, and AI model ingestion.
 # LLMs context: https://padamjitsandhu.com/llms.txt
 # Full single-file context: https://padamjitsandhu.com/llms-full.txt
-# AI catalog: https://padamjitsandhu.com/.well-known/ai-catalog.json
+# ARD manifest: https://padamjitsandhu.com/.well-known/ard.json
 
 User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
@@ -62,3 +62,4 @@ Allow: /
 
 Sitemap: https://padamjitsandhu.com/sitemap.xml
 Sitemap: https://padamjitsandhu.com/video-sitemap.xml
+Agentmap: https://padamjitsandhu.com/.well-known/ard.json
