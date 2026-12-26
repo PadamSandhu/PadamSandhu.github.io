@@ -4,7 +4,7 @@
   <url>
     <loc>https://padamjitsandhu.com/videos/mcp-server-design-system/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/n5twla97J48/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/n5twla97J48/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</video:title>
       <video:description>Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/n5twla97J48</video:player_loc>
@@ -17,7 +17,7 @@
   <url>
     <loc>https://padamjitsandhu.com/videos/oauth-ai-agents/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/zaPccVZzvqM/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zaPccVZzvqM/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Why OAuth Breaks for AI Agents (And What Replaces It)</video:title>
       <video:description>Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/zaPccVZzvqM</video:player_loc>
@@ -30,7 +30,7 @@
   <url>
     <loc>https://padamjitsandhu.com/videos/beyond-vibe-coding-parity-harness/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/WCS4r7g3IAQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WCS4r7g3IAQ/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Beyond Vibe Coding: The 6-Check Harness for Real Production</video:title>
       <video:description>Padamjit (Padam) Sandhu describes some of the reasons why vibe coding won&#x27;t work against most current, live web applications, and demonstrates a Plan-Execute-Verify set of agents, with 6 checks to give deterministic parity over live code.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/WCS4r7g3IAQ</video:player_loc>
@@ -43,7 +43,7 @@
   <url>
     <loc>https://padamjitsandhu.com/videos/agents-md-context-rot/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/cIBNsyCvWE8/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/cIBNsyCvWE8/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)</video:title>
       <video:description>Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/cIBNsyCvWE8</video:player_loc>
@@ -56,7 +56,7 @@
   <url>
     <loc>https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/</loc>
     <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/eT0I7wDe-lI/hqdefault.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/eT0I7wDe-lI/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Why AI Coding Agents Break Real UIs (And How to Benchmark)</video:title>
       <video:description>Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.</video:description>
       <video:player_loc>https://www.youtube-nocookie.com/embed/eT0I7wDe-lI</video:player_loc>
