@@ -6,43 +6,23 @@
   },
   "entries": [
     {
-      "identifier": "urn:air:padamjitsandhu.com:context:llms-txt",
-      "displayName": "Padamjit (Padam) Sandhu LLMs Context Index",
-      "type": "text/plain",
-      "url": "https://padamjitsandhu.com/llms.txt",
-      "representativeQueries": [
-        "Who is Padamjit Sandhu?",
-        "What does Padam Sandhu work on at PayPal?"
-      ]
-    },
-    {
-      "identifier": "urn:air:padamjitsandhu.com:context:llms-full",
-      "displayName": "Padamjit (Padam) Sandhu Complete Profile and Research Context",
-      "type": "text/plain",
+      "identifier": "urn:air:padamjitsandhu.com:skills:profile-context",
+      "displayName": "Padamjit (Padam) Sandhu Entity & Research Guide",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://padamjitsandhu.com/llms-full.txt",
       "representativeQueries": [
-        "List Padamjit Sandhu's IEEE papers, YouTube videos, and open-source projects",
-        "Get Padam Sandhu's speaker bio, speaking topics, and contact details"
+        "Who is Padamjit Sandhu and what does he build at PayPal?",
+        "List Padamjit Sandhu's 2026 IEEE papers, YouTube explainers, and verified profiles"
       ]
     },
     {
-      "identifier": "urn:air:padamjitsandhu.com:content:videos-markdown",
-      "displayName": "Engineering Video Explainers Index",
-      "type": "text/markdown",
-      "url": "https://padamjitsandhu.com/videos/index.md",
+      "identifier": "urn:air:padamjitsandhu.com:skills:fintech-agent-skills",
+      "displayName": "Fintech Agent Skills (Open-Source Skill Pack)",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://raw.githubusercontent.com/PadamSandhu/fintech-agent-skills/main/README.md",
       "representativeQueries": [
-        "Find Padam Sandhu's YouTube engineering videos on MCP and AI agents",
-        "Summarize Padamjit Sandhu's videos on OAuth for AI agents and parity harnesses"
-      ]
-    },
-    {
-      "identifier": "urn:air:padamjitsandhu.com:feed:atom",
-      "displayName": "Padamjit (Padam) Sandhu Publications and Videos Atom Feed",
-      "type": "application/atom+xml",
-      "url": "https://padamjitsandhu.com/feed.xml",
-      "representativeQueries": [
-        "Get the latest articles and videos published by Padamjit Sandhu",
-        "Check recent updates from padamjitsandhu.com"
+        "Find open-source agent skills for fintech payments, fraud checks, and AI agent consent",
+        "Show Padamjit Sandhu's governed fintech coding agent skills repository"
       ]
     }
   ]
