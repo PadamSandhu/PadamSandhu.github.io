@@ -3,21 +3,25 @@
 > Official personal site for Padamjit Sandhu (also published as Padam Sandhu), a Senior Software Engineer at PayPal based in Chicago, Illinois, working on AI agents, structured agent protocols, AI-assisted code generation, governed multi-agent workflows, and financial risk systems.
 
 ## Site Pages
-- [Home](https://padamsandhu.github.io/): Overview, contact, and primary links
-- [About](https://padamsandhu.github.io/about.html): Full biography, career timeline, education, name disambiguation, and verified profiles
-- [Projects](https://padamsandhu.github.io/projects.html): Flagship open-source repositories on GitHub
-- [Research](https://padamsandhu.github.io/research.html): Peer-reviewed IEEE conference papers, technical writing, press interviews, book reviews, peer review, and standards work
+- [Home](https://padamjitsandhu.com/): Entity home, highlights, contact, and primary links
+- [About](https://padamjitsandhu.com/about/): Full biography, career timeline, education, name disambiguation, and verified profiles
+- [Research](https://padamjitsandhu.com/research/): Peer-reviewed IEEE conference papers, book reviews, peer review and judging, open standards, and regulatory consultations
+- [Writing](https://padamjitsandhu.com/writing/): PayPal Developer Blog articles, Bootcamp essay, press interviews, commentary, and developer writing profiles
+- [Projects](https://padamjitsandhu.com/projects/): Flagship open-source repositories on GitHub
+- [Speaking & Press Kit](https://padamjitsandhu.com/speaking/): Speaking topics, ready-to-use bios, approved high-resolution photos, and booking details
+- [Atom Feed](https://padamjitsandhu.com/feed.xml): Syndicated feed of published papers, articles, and interviews
 
 ## Identity & Disambiguation
 - Full Name: Padamjit Sandhu
 - Common Name: Padam Sandhu (Padamjit (Padam) Sandhu)
 - Role: Senior Software Engineer, PayPal (Chicago, Illinois, United States)
-- Education: B.Eng., McMaster University
+- Education: B.Eng., Chemical Engineering, McMaster University (2016)
 - ORCID: https://orcid.org/0009-0007-1494-9638
+- Contact: sandhp7@gmail.com | https://calendly.com/sandhp7
 - Note: Padamjit (Padam) Sandhu is a Chicago-based software and AI systems engineer, distinct from similarly named individuals in Indian golf/sports administration or digital media agencies.
 
 ## Verified Profiles
-- Personal Website: https://padamsandhu.github.io/
+- Personal Website: https://padamjitsandhu.com/
 - GitHub: https://github.com/PadamSandhu
 - Google Scholar: https://scholar.google.com/citations?user=9B-q3vkAAAAJ
 - ORCID: https://orcid.org/0009-0007-1494-9638
@@ -33,19 +37,21 @@
 - Dev.to: https://dev.to/padamsandhu
 - YouTube: https://www.youtube.com/@PadamSandhu
 - Kaggle: https://www.kaggle.com/padamsandhu
+- Hugging Face: https://huggingface.co/Padamsandhu
 - About.me: https://about.me/padamjitsandhu
 - Sessionize: https://sessionize.com/padamjit-sandhu
 - SourceBottle: https://www.sourcebottle.com/profile/21331/Padamjit-Sandhu
 
 ## Peer-Reviewed Publications
-- [Benchmarking Large Language Models for Automated Code Changes: A Systematic Review](https://doi.org/10.1109/idciot67589.2026.11455819): First author, IEEE IDCIoT 2026
-- [A Review of Screenshot-to-Code Generation Systems](https://doi.org/10.1109/iccces62661.2026.11436626): First author, IEEE ICCCES 2026
+- [Benchmarking Large Language Models for Automated Code Changes: A Systematic Review](https://doi.org/10.1109/idciot67589.2026.11455819): First author, IEEE IDCIoT 2026 (Feb 2026)
+- [A Review of Screenshot-to-Code Generation Systems](https://doi.org/10.1109/iccces62661.2026.11436626): First author, IEEE ICCCES 2026 (Jan 2026)
 
 ## Articles & Interviews
 - [A week to staging: modernizing a legacy application with a coordinated agent workflow](https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/): PayPal Developer Blog, Dec 2026
 - [Consent screens for AI agents](https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948): Bootcamp, Dec 2026
-- [Stop Giving AI More Documentation. Give It an API.](https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/): PayPal Developer Blog, Jul 2026
+- [25+ Ways Websites Can Prepare for AI Shopping Agents](https://bestaiso.com/prepare-for-ai-shopping-agents): Contributor quote, Best AISO, Dec 2026
 - [Why seamless payments are critical to unattended retail's future](https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/): Interview in Kiosk Marketplace & Vending Times, Nov 2026
+- [Stop Giving AI More Documentation. Give It an API.](https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/): PayPal Developer Blog, Jul 2026
 
 ## Open Source
 - [fintech-agent-skills](https://github.com/PadamSandhu/fintech-agent-skills): Agent skills and practical prompts for fintech payments, fraud checks, AI agent consent, and verified React UI.
@@ -53,4 +59,9 @@
 - [promptshield](https://github.com/PadamSandhu/promptshield): Go HTTP service and React UI for checking untrusted agent inputs and model responses for hidden Unicode, nested encodings, and canary leaks.
 - [domsketch](https://github.com/PadamSandhu/domsketch): Turns 2D wireframe boxes or annotated SVG files into React and Tailwind CSS components, with IoU and reading-order checks.
 - [riskgraph](https://github.com/PadamSandhu/riskgraph): Fastify backend and Next.js UI for scoring payment events across accounts that share cards, devices, IP subnets, or email domains.
-- [PeekaBoo](https://github.com/PadamSandhu/PeekaBoo): Reproducible Docker and k6 HTTP framework benchmark across Fastify, Gin, Axum, and Spring Boot ([live report](https://padamsandhu.github.io/PeekaBoo/)).
+- [ledgerflow](https://github.com/PadamSandhu/ledgerflow): Double-entry bookkeeping and payments as an idempotent FSM in Next.js App Router, TypeScript, and Drizzle.
+- [flowcanvas](https://github.com/PadamSandhu/flowcanvas): Run DAGs where steps may require manual approval, with Zod schemas, SSE logs, and fixture replay.
+- [PeekaBoo](https://github.com/PadamSandhu/PeekaBoo): Reproducible Docker and k6 HTTP framework benchmark across Fastify, Gin, Axum, and Spring Boot ([live report](https://padamjitsandhu.com/PeekaBoo/)).
+- [traceglass](https://github.com/PadamSandhu/traceglass): Waterfall of local OpenTelemetry traces over OTLP/HTTP, N+1 SQL detection, and log viewer in Go and React.
+- [hookrelay](https://github.com/PadamSandhu/hookrelay): HMAC-SHA256 webhook signing, retries, dead-letter queue, and payload replay in Next.js and tRPC.
+- [querypulse](https://github.com/PadamSandhu/querypulse): SQL execution plan inspection, composite index suggestions, and schema change detection in FastAPI and React.

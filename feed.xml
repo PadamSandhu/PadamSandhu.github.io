@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Padamjit (Padam) Sandhu</title>
+  <subtitle>Peer-reviewed IEEE conference papers, technical engineering articles, and press interviews on AI agents and regulated financial software.</subtitle>
+  <id>https://padamjitsandhu.com/</id>
+  <link href="https://padamjitsandhu.com/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://padamjitsandhu.com/" rel="alternate" type="text/html"/>
+  <updated>2026-12-25T18:00:00Z</updated>
+  <author>
+    <name>Padamjit (Padam) Sandhu</name>
+    <uri>https://padamjitsandhu.com/</uri>
+    <email>sandhp7@gmail.com</email>
+  </author>
+
+  <entry>
+    <title>A week to staging: modernizing a legacy application with a coordinated agent workflow</title>
+    <id>https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/</id>
+    <link href="https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/" rel="alternate" type="text/html"/>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>PayPal Developer Blog article on coordinating development and test agents to rebuild a legacy web application to staging in a week with automated behavioral parity verification.</summary>
+  </entry>
+
+  <entry>
+    <title>Consent screens for AI agents</title>
+    <id>https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948</id>
+    <link href="https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948" rel="alternate" type="text/html"/>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Bootcamp essay examining scoped mandates, spending caps, merchant constraints, audit logs, and revocation controls for AI payment agents.</summary>
+  </entry>
+
+  <entry>
+    <title>25+ Ways Websites Can Prepare for AI Shopping Agents</title>
+    <id>https://bestaiso.com/prepare-for-ai-shopping-agents</id>
+    <link href="https://bestaiso.com/prepare-for-ai-shopping-agents" rel="alternate" type="text/html"/>
+    <published>2026-12-01T00:00:00Z</published>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <summary>Contributor commentary in Best AISO on preparing commerce sites and structured interfaces for AI shopping agents.</summary>
+  </entry>
+
+  <entry>
+    <title>Why seamless payments are critical to unattended retail's future</title>
+    <id>https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/</id>
+    <link href="https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/" rel="alternate" type="text/html"/>
+    <published>2026-11-01T00:00:00Z</published>
+    <updated>2026-11-01T00:00:00Z</updated>
+    <summary>Interview in Kiosk Marketplace and Vending Times on reliable payment infrastructure and fraud controls for unattended retail.</summary>
+  </entry>
+
+  <entry>
+    <title>Stop Giving AI More Documentation. Give It an API.</title>
+    <id>https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/</id>
+    <link href="https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/" rel="alternate" type="text/html"/>
+    <published>2026-07-13T00:00:00Z</published>
+    <updated>2026-07-13T00:00:00Z</updated>
+    <summary>PayPal Developer Blog article on exposing structured design system knowledge through a queryable Model Context Protocol server for AI coding agents.</summary>
+  </entry>
+
+  <entry>
+    <title>Benchmarking Large Language Models for Automated Code Changes: A Systematic Review</title>
+    <id>https://doi.org/10.1109/idciot67589.2026.11455819</id>
+    <link href="https://doi.org/10.1109/idciot67589.2026.11455819" rel="alternate" type="text/html"/>
+    <published>2026-02-01T00:00:00Z</published>
+    <updated>2026-02-01T00:00:00Z</updated>
+    <summary>First-authored peer-reviewed IEEE IDCIoT 2026 conference paper reviewing benchmarks and evaluation methodologies for LLM-driven automated code changes.</summary>
+  </entry>
+
+  <entry>
+    <title>A Review of Screenshot-to-Code Generation Systems</title>
+    <id>https://doi.org/10.1109/iccces62661.2026.11436626</id>
+    <link href="https://doi.org/10.1109/iccces62661.2026.11436626" rel="alternate" type="text/html"/>
+    <published>2026-01-01T00:00:00Z</published>
+    <updated>2026-01-01T00:00:00Z</updated>
+    <summary>First-authored peer-reviewed IEEE ICCCES 2026 conference paper surveying architectures, datasets, and evaluation metrics for screenshot-to-code systems.</summary>
+  </entry>
+</feed>

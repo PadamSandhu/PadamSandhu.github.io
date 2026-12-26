@@ -1,0 +1,16 @@
+{
+  "name": "Padamjit (Padam) Sandhu",
+  "short_name": "Padam Sandhu",
+  "description": "Senior Software Engineer at PayPal in Chicago working on AI agents, structured agent protocols, AI-assisted code generation, governed multi-agent workflows, and financial risk systems.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F9FAFB",
+  "theme_color": "#1E40AF",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
