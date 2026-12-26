@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Padamjit (Padam) Sandhu">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Padamjit (Padam) Sandhu" href="https://padamjitsandhu.com/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+  <title>Why OAuth Breaks for AI Agents (And What Replaces It) | Padamjit (Padam) Sandhu</title>
+  <meta name="description" content="Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.">
+  <link rel="canonical" href="https://padamjitsandhu.com/videos/oauth-ai-agents/">
+
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="video.other">
+  <meta property="og:title" content="Why OAuth Breaks for AI Agents (And What Replaces It) | Padamjit (Padam) Sandhu">
+  <meta property="og:description" content="Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.">
+  <meta property="og:url" content="https://padamjitsandhu.com/videos/oauth-ai-agents/">
+  <meta property="og:site_name" content="Padamjit (Padam) Sandhu">
+  <meta property="og:image" content="https://i.ytimg.com/vi/zaPccVZzvqM/hqdefault.jpg">
+  <meta property="og:image:alt" content="Why OAuth Breaks for AI Agents (And What Replaces It)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@sandhp7">
+  <meta name="twitter:creator" content="@sandhp7">
+  <meta name="twitter:title" content="Why OAuth Breaks for AI Agents (And What Replaces It)">
+  <meta name="twitter:description" content="Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/zaPccVZzvqM/hqdefault.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://padamjitsandhu.com/#website",
+      "url": "https://padamjitsandhu.com/",
+      "name": "Padamjit (Padam) Sandhu",
+      "alternateName": [
+        "Padamjit Sandhu",
+        "Padam Sandhu"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://padamjitsandhu.com/#person",
+      "name": "Padamjit Sandhu",
+      "alternateName": [
+        "Padam Sandhu",
+        "Padamjit (Padam) Sandhu"
+      ],
+      "url": "https://padamjitsandhu.com/",
+      "identifier": "https://orcid.org/0009-0007-1494-9638"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://padamjitsandhu.com/videos/oauth-ai-agents/#webpage",
+      "url": "https://padamjitsandhu.com/videos/oauth-ai-agents/",
+      "name": "Why OAuth Breaks for AI Agents (And What Replaces It) | Padamjit (Padam) Sandhu",
+      "dateCreated": "2026-12-26T08:46:00-06:00",
+      "dateModified": "2026-12-26T08:46:00-06:00",
+      "isPartOf": {
+        "@id": "https://padamjitsandhu.com/#website"
+      },
+      "about": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://padamjitsandhu.com/videos/oauth-ai-agents/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://padamjitsandhu.com/videos/oauth-ai-agents/#video"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://padamjitsandhu.com/videos/oauth-ai-agents/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://padamjitsandhu.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Videos",
+          "item": "https://padamjitsandhu.com/videos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "OAuth vs. Task-Scoped Mandates for AI Agents",
+          "item": "https://padamjitsandhu.com/videos/oauth-ai-agents/"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://padamjitsandhu.com/videos/oauth-ai-agents/#video",
+      "name": "Why OAuth Breaks for AI Agents (And What Replaces It)",
+      "description": "Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/zaPccVZzvqM/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/zaPccVZzvqM/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-26T08:46:00-06:00",
+      "duration": "PT4M9S",
+      "inLanguage": "en",
+      "contentUrl": "https://www.youtube.com/watch?v=zaPccVZzvqM",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/zaPccVZzvqM",
+      "author": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "publisher": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "hasPart": [
+        {
+          "@type": "Clip",
+          "name": "The master keycard problem",
+          "startOffset": 0,
+          "endOffset": 25,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=0"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why OAuth bearer tokens fail for autonomous AI agents",
+          "startOffset": 25,
+          "endOffset": 58,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=25"
+        },
+        {
+          "@type": "Clip",
+          "name": "Broad scopes and long-lived refresh tokens",
+          "startOffset": 58,
+          "endOffset": 85,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=58"
+        },
+        {
+          "@type": "Clip",
+          "name": "The confused deputy problem in agent context windows",
+          "startOffset": 85,
+          "endOffset": 109,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=85"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why confirmation pop-ups fail after a few minutes",
+          "startOffset": 109,
+          "endOffset": 127,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=109"
+        },
+        {
+          "@type": "Clip",
+          "name": "Task-scoped mandates enforced at the API gateway",
+          "startOffset": 127,
+          "endOffset": 155,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=127"
+        },
+        {
+          "@type": "Clip",
+          "name": "Separating user identity from cryptographic agent identity",
+          "startOffset": 155,
+          "endOffset": 178,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=155"
+        },
+        {
+          "@type": "Clip",
+          "name": "Instant revocation and when standard OAuth is still enough",
+          "startOffset": 178,
+          "endOffset": 208,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=178"
+        },
+        {
+          "@type": "Clip",
+          "name": "Three changes before giving an agent write access",
+          "startOffset": 208,
+          "endOffset": 225,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=208"
+        },
+        {
+          "@type": "Clip",
+          "name": "Designing locks that never trust a broad key",
+          "startOffset": 225,
+          "endOffset": 249,
+          "url": "https://www.youtube.com/watch?v=zaPccVZzvqM&t=225"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">PS</span>
+        <span>Padamjit Sandhu</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/about/">About</a>
+        <a href="/research/">Research</a>
+        <a href="/writing/">Writing</a>
+        <a href="/videos/" aria-current="page">Videos</a>
+        <a href="/projects/">Projects</a>
+        <a href="/speaking/">Speaking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/videos/">Videos</a></li>
+        <li aria-current="page">OAuth vs. Task-Scoped Mandates for AI Agents</li>
+      </ol>
+    </nav>
+
+    <header class="page-header">
+      <h1>Why OAuth Breaks for AI Agents (And What Replaces It)</h1>
+      <p class="page-lead">By Padamjit (Padam) Sandhu &middot; 4:09 &middot; <a href="https://www.youtube.com/watch?v=zaPccVZzvqM">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdy7iE8v2q8M">Full 5-video series</a></p>
+    </header>
+
+    <section class="section" aria-label="Video player" style="margin-top: 1.75rem;">
+      <figure class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/zaPccVZzvqM"
+            title="Why OAuth Breaks for AI Agents (And What Replaces It)"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <figcaption class="video-caption">
+          <p class="ledger-desc ledger-desc-ink">Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="overview-heading">
+      <div class="section-head">
+        <h2 id="overview-heading">About this walkthrough</h2>
+        <a class="section-link" href="https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948">Bootcamp: Consent screens for AI agents</a>
+      </div>
+      <div class="prose-block">
+        <p>Conventional OAuth relies on the user clicking &#x27;Allow&#x27; at an appropriate prompt. So if an agent acts on behalf of the user to make, perhaps, tens or hundreds of calls to other services, it will typically be granted quite broad scope, and may receive long-lived Refresh Tokens. This talk, aimed at back-end developers and others with an interest in security and FinTech, covers Indirect Prompt Injection; the inadequacy of &#x27;click to approve&#x27; dialogs; checking Mandates at an API Gateway; distinguishing between the identities of the user and their agent; and revoking Mandates. It builds on material in a recent blog post on Consent screens for payment agents acting autonomously, and on work in OpenID Foundation and Kantara. The opinions expressed are Padamjit&#x27;s, and not those of his employer, PayPal.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="chapters-heading">
+      <div class="section-head">
+        <h2 id="chapters-heading">Chapters</h2>
+        <a class="section-link" href="https://www.youtube.com/watch?v=zaPccVZzvqM">Open with captions on YouTube</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=0">0:00</a></div>
+          <div class="ledger-body"><span class="ledger-title">The master keycard problem</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=25">0:25</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why OAuth bearer tokens fail for autonomous AI agents</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=58">0:58</a></div>
+          <div class="ledger-body"><span class="ledger-title">Broad scopes and long-lived refresh tokens</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=85">1:25</a></div>
+          <div class="ledger-body"><span class="ledger-title">The confused deputy problem in agent context windows</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=109">1:49</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why confirmation pop-ups fail after a few minutes</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=127">2:07</a></div>
+          <div class="ledger-body"><span class="ledger-title">Task-scoped mandates enforced at the API gateway</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=155">2:35</a></div>
+          <div class="ledger-body"><span class="ledger-title">Separating user identity from cryptographic agent identity</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=178">2:58</a></div>
+          <div class="ledger-body"><span class="ledger-title">Instant revocation and when standard OAuth is still enough</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=208">3:28</a></div>
+          <div class="ledger-body"><span class="ledger-title">Three changes before giving an agent write access</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=zaPccVZzvqM&amp;t=225">3:45</a></div>
+          <div class="ledger-body"><span class="ledger-title">Designing locks that never trust a broad key</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="more-videos-heading">
+      <div class="section-head">
+        <h2 id="more-videos-heading">More videos in this series</h2>
+        <a class="section-link" href="/videos/">All 5 video explainers</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key">3:48<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/mcp-server-design-system/">Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:21<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/beyond-vibe-coding-parity-harness/">Beyond Vibe Coding: The 6-Check Harness for Real Production</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the reasons why vibe coding won&#x27;t work against most current, live web applications, and demonstrates a Plan-Execute-Verify set of agents, with 6 checks to give deterministic parity over live code.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:10<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/agents-md-context-rot/">Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:07<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/ai-ui-benchmark-screenshot-to-code/">Why AI Coding Agents Break Real UIs (And How to Benchmark)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Padamjit (Padam) Sandhu. Personal website; opinions expressed here are my own. Updated December 26, 2026.</div>
+      <div class="footer-links">
+        <a href="/feed.xml">Atom feed</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="mailto:sandhp7@gmail.com">Email</a>
+        <a href="https://calendly.com/sandhp7">Calendly</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

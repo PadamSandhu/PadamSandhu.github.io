@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://padamjitsandhu.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://padamjitsandhu.com/about/</loc>
@@ -14,7 +14,31 @@
   </url>
   <url>
     <loc>https://padamjitsandhu.com/writing/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://padamjitsandhu.com/videos/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://padamjitsandhu.com/videos/mcp-server-design-system/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://padamjitsandhu.com/videos/oauth-ai-agents/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://padamjitsandhu.com/videos/beyond-vibe-coding-parity-harness/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://padamjitsandhu.com/videos/agents-md-context-rot/</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://padamjitsandhu.com/projects/</loc>
@@ -22,7 +46,7 @@
   </url>
   <url>
     <loc>https://padamjitsandhu.com/speaking/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://padamjitsandhu.com/PeekaBoo/</loc>

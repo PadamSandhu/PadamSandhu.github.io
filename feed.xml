@@ -5,7 +5,7 @@
   <id>https://padamjitsandhu.com/</id>
   <link href="https://padamjitsandhu.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://padamjitsandhu.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-26T04:10:00Z</updated>
+  <updated>2026-12-26T15:00:00Z</updated>
   <author>
     <name>Padamjit (Padam) Sandhu</name>
     <uri>https://padamjitsandhu.com/</uri>
@@ -13,12 +13,48 @@
   </author>
 
   <entry>
+    <title>Why AI Coding Agents Break Real UIs (And How to Benchmark)</title>
+    <id>https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/</id>
+    <link href="https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/" rel="alternate" type="text/html"/>
+    <published>2026-12-26T14:56:00Z</published>
+    <updated>2026-12-26T14:56:00Z</updated>
+    <summary>Engineering video explainer by Padamjit (Padam) Sandhu on why Figma-to-React screenshot-to-code agents break real UIs, why SSIM pixel scores mislead teams, and how to benchmark generated interfaces.</summary>
+  </entry>
+
+  <entry>
+    <title>Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)</title>
+    <id>https://padamjitsandhu.com/videos/agents-md-context-rot/</id>
+    <link href="https://padamjitsandhu.com/videos/agents-md-context-rot/" rel="alternate" type="text/html"/>
+    <published>2026-12-26T14:53:00Z</published>
+    <updated>2026-12-26T14:53:00Z</updated>
+    <summary>Engineering video explainer by Padamjit (Padam) Sandhu on why bloated AGENTS.md and CLAUDE.md files cause context rot and how a 3-layer context stack plus deterministic linters restores accuracy.</summary>
+  </entry>
+
+  <entry>
+    <title>Beyond Vibe Coding: The 6-Check Harness for Real Production</title>
+    <id>https://padamjitsandhu.com/videos/beyond-vibe-coding-parity-harness/</id>
+    <link href="https://padamjitsandhu.com/videos/beyond-vibe-coding-parity-harness/" rel="alternate" type="text/html"/>
+    <published>2026-12-26T14:50:00Z</published>
+    <updated>2026-12-26T14:50:00Z</updated>
+    <summary>Engineering video explainer by Padamjit (Padam) Sandhu on Plan-Execute-Verify multi-agent workflows and a 6-check deterministic parity harness for legacy web applications.</summary>
+  </entry>
+
+  <entry>
+    <title>Why OAuth Breaks for AI Agents (And What Replaces It)</title>
+    <id>https://padamjitsandhu.com/videos/oauth-ai-agents/</id>
+    <link href="https://padamjitsandhu.com/videos/oauth-ai-agents/" rel="alternate" type="text/html"/>
+    <published>2026-12-26T14:46:00Z</published>
+    <updated>2026-12-26T14:46:00Z</updated>
+    <summary>Engineering video explainer by Padamjit (Padam) Sandhu on why standard OAuth bearer tokens break for autonomous AI agents and how task-scoped mandates and cryptographic agent identity close the gap.</summary>
+  </entry>
+
+  <entry>
     <title>Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</title>
-    <id>https://www.youtube.com/watch?v=py_UojU7ajM</id>
-    <link href="https://www.youtube.com/watch?v=py_UojU7ajM" rel="alternate" type="text/html"/>
-    <published>2026-12-26T04:36:00Z</published>
-    <updated>2026-12-26T04:36:00Z</updated>
-    <summary>Four-minute engineering video explaining why long Markdown docs cause AI coding agents to hallucinate props and how a scoped Model Context Protocol (MCP) server over live TypeScript types and JSON rules fixes it.</summary>
+    <id>https://padamjitsandhu.com/videos/mcp-server-design-system/</id>
+    <link href="https://padamjitsandhu.com/videos/mcp-server-design-system/" rel="alternate" type="text/html"/>
+    <published>2026-12-26T14:42:00Z</published>
+    <updated>2026-12-26T14:42:00Z</updated>
+    <summary>Engineering video explainer by Padamjit (Padam) Sandhu on why long Markdown docs cause AI coding agents to hallucinate props and how a scoped Model Context Protocol (MCP) server fixes it.</summary>
   </entry>
 
   <entry>

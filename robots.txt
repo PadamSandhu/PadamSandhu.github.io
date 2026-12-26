@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://padamjitsandhu.com/sitemap.xml
+Sitemap: https://padamjitsandhu.com/video-sitemap.xml

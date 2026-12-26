@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Padamjit (Padam) Sandhu">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Padamjit (Padam) Sandhu" href="https://padamjitsandhu.com/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+  <title>Why AI Coding Agents Break Real UIs (And How to Benchmark) | Padamjit (Padam) Sandhu</title>
+  <meta name="description" content="Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.">
+  <link rel="canonical" href="https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/">
+
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="video.other">
+  <meta property="og:title" content="Why AI Coding Agents Break Real UIs (And How to Benchmark) | Padamjit (Padam) Sandhu">
+  <meta property="og:description" content="Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.">
+  <meta property="og:url" content="https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/">
+  <meta property="og:site_name" content="Padamjit (Padam) Sandhu">
+  <meta property="og:image" content="https://i.ytimg.com/vi/eT0I7wDe-lI/hqdefault.jpg">
+  <meta property="og:image:alt" content="Why AI Coding Agents Break Real UIs (And How to Benchmark)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@sandhp7">
+  <meta name="twitter:creator" content="@sandhp7">
+  <meta name="twitter:title" content="Why AI Coding Agents Break Real UIs (And How to Benchmark)">
+  <meta name="twitter:description" content="Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/eT0I7wDe-lI/hqdefault.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://padamjitsandhu.com/#website",
+      "url": "https://padamjitsandhu.com/",
+      "name": "Padamjit (Padam) Sandhu",
+      "alternateName": [
+        "Padamjit Sandhu",
+        "Padam Sandhu"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://padamjitsandhu.com/#person",
+      "name": "Padamjit Sandhu",
+      "alternateName": [
+        "Padam Sandhu",
+        "Padamjit (Padam) Sandhu"
+      ],
+      "url": "https://padamjitsandhu.com/",
+      "identifier": "https://orcid.org/0009-0007-1494-9638"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/#webpage",
+      "url": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/",
+      "name": "Why AI Coding Agents Break Real UIs (And How to Benchmark) | Padamjit (Padam) Sandhu",
+      "dateCreated": "2026-12-26T08:56:00-06:00",
+      "dateModified": "2026-12-26T08:56:00-06:00",
+      "isPartOf": {
+        "@id": "https://padamjitsandhu.com/#website"
+      },
+      "about": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/#video"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://padamjitsandhu.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Videos",
+          "item": "https://padamjitsandhu.com/videos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Benchmarking Screenshot-to-Code AI UIs",
+          "item": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/#video",
+      "name": "Why AI Coding Agents Break Real UIs (And How to Benchmark)",
+      "description": "Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/eT0I7wDe-lI/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/eT0I7wDe-lI/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-26T08:56:00-06:00",
+      "duration": "PT4M7S",
+      "inLanguage": "en",
+      "contentUrl": "https://www.youtube.com/watch?v=eT0I7wDe-lI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/eT0I7wDe-lI",
+      "author": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "publisher": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "hasPart": [
+        {
+          "@type": "Clip",
+          "name": "The movie-set storefront illusion",
+          "startOffset": 0,
+          "endOffset": 28,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=0"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why fast Figma-to-React code breaks on resize",
+          "startOffset": 28,
+          "endOffset": 51,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=28"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why pixel overlap and SSIM benchmarks mislead teams",
+          "startOffset": 51,
+          "endOffset": 78,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=51"
+        },
+        {
+          "@type": "Clip",
+          "name": "Four recurring defects in AI UI generation",
+          "startOffset": 78,
+          "endOffset": 109,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=78"
+        },
+        {
+          "@type": "Clip",
+          "name": "The 4-axis UI evaluation rubric",
+          "startOffset": 109,
+          "endOffset": 142,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=109"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why one-shot image-to-JSX leaves models flying blind",
+          "startOffset": 142,
+          "endOffset": 162,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=142"
+        },
+        {
+          "@type": "Clip",
+          "name": "The closed Render-Inspect-Repair browser loop",
+          "startOffset": 162,
+          "endOffset": 188,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=162"
+        },
+        {
+          "@type": "Clip",
+          "name": "Grounding UI generation in live design tokens",
+          "startOffset": 188,
+          "endOffset": 202,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=188"
+        },
+        {
+          "@type": "Clip",
+          "name": "Three CI gates before merging AI-generated UI",
+          "startOffset": 202,
+          "endOffset": 223,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=202"
+        },
+        {
+          "@type": "Clip",
+          "name": "Building real framing behind the paint",
+          "startOffset": 223,
+          "endOffset": 247,
+          "url": "https://www.youtube.com/watch?v=eT0I7wDe-lI&t=223"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">PS</span>
+        <span>Padamjit Sandhu</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/about/">About</a>
+        <a href="/research/">Research</a>
+        <a href="/writing/">Writing</a>
+        <a href="/videos/" aria-current="page">Videos</a>
+        <a href="/projects/">Projects</a>
+        <a href="/speaking/">Speaking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/videos/">Videos</a></li>
+        <li aria-current="page">Benchmarking Screenshot-to-Code AI UIs</li>
+      </ol>
+    </nav>
+
+    <header class="page-header">
+      <h1>Why AI Coding Agents Break Real UIs (And How to Benchmark)</h1>
+      <p class="page-lead">By Padamjit (Padam) Sandhu &middot; 4:07 &middot; <a href="https://www.youtube.com/watch?v=eT0I7wDe-lI">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdy7iE8v2q8M">Full 5-video series</a></p>
+    </header>
+
+    <section class="section" aria-label="Video player" style="margin-top: 1.75rem;">
+      <figure class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/eT0I7wDe-lI"
+            title="Why AI Coding Agents Break Real UIs (And How to Benchmark)"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <figcaption class="video-caption">
+          <p class="ledger-desc ledger-desc-ink">Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="overview-heading">
+      <div class="section-head">
+        <h2 id="overview-heading">About this walkthrough</h2>
+        <a class="section-link" href="https://doi.org/10.1109/iccces62661.2026.11436626">IEEE ICCCES 2026: A Review of Screenshot-to-Code Generation Systems</a>
+      </div>
+      <div class="prose-block">
+        <p>There are many deficiencies in the UI produced by applying various vision-based models to a screenshot of a design, which simple measures of pixel correspondence will not detect. These include hard-coded widths, incorrect and incomplete tab sequences, lack of appropriate ARIA attributes and values, and colors differing from the design. Padamjit describes a range of tests to apply along 4 dimensions, running in a Render-Inspect-Repair cycle, all headless, including Axe tests for accessibility, and checking correspondence to design tokens. He advocates at least 3 sets of tests to pass in CI. Based on material in his IEEE ICCCES 2026 paper. Opinions are those of the author, not PayPal.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="chapters-heading">
+      <div class="section-head">
+        <h2 id="chapters-heading">Chapters</h2>
+        <a class="section-link" href="https://www.youtube.com/watch?v=eT0I7wDe-lI">Open with captions on YouTube</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=0">0:00</a></div>
+          <div class="ledger-body"><span class="ledger-title">The movie-set storefront illusion</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=28">0:28</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why fast Figma-to-React code breaks on resize</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=51">0:51</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why pixel overlap and SSIM benchmarks mislead teams</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=78">1:18</a></div>
+          <div class="ledger-body"><span class="ledger-title">Four recurring defects in AI UI generation</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=109">1:49</a></div>
+          <div class="ledger-body"><span class="ledger-title">The 4-axis UI evaluation rubric</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=142">2:22</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why one-shot image-to-JSX leaves models flying blind</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=162">2:42</a></div>
+          <div class="ledger-body"><span class="ledger-title">The closed Render-Inspect-Repair browser loop</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=188">3:08</a></div>
+          <div class="ledger-body"><span class="ledger-title">Grounding UI generation in live design tokens</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=202">3:22</a></div>
+          <div class="ledger-body"><span class="ledger-title">Three CI gates before merging AI-generated UI</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=eT0I7wDe-lI&amp;t=223">3:43</a></div>
+          <div class="ledger-body"><span class="ledger-title">Building real framing behind the paint</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="more-videos-heading">
+      <div class="section-head">
+        <h2 id="more-videos-heading">More videos in this series</h2>
+        <a class="section-link" href="/videos/">All 5 video explainers</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key">3:48<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/mcp-server-design-system/">Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:09<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/oauth-ai-agents/">Why OAuth Breaks for AI Agents (And What Replaces It)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:21<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/beyond-vibe-coding-parity-harness/">Beyond Vibe Coding: The 6-Check Harness for Real Production</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the reasons why vibe coding won&#x27;t work against most current, live web applications, and demonstrates a Plan-Execute-Verify set of agents, with 6 checks to give deterministic parity over live code.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:10<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/agents-md-context-rot/">Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Padamjit (Padam) Sandhu. Personal website; opinions expressed here are my own. Updated December 26, 2026.</div>
+      <div class="footer-links">
+        <a href="/feed.xml">Atom feed</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="mailto:sandhp7@gmail.com">Email</a>
+        <a href="https://calendly.com/sandhp7">Calendly</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

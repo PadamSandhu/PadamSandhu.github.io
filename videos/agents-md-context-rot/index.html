@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Padamjit (Padam) Sandhu">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Padamjit (Padam) Sandhu" href="https://padamjitsandhu.com/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+  <title>Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now) | Padamjit (Padam) Sandhu</title>
+  <meta name="description" content="Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.">
+  <link rel="canonical" href="https://padamjitsandhu.com/videos/agents-md-context-rot/">
+
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="video.other">
+  <meta property="og:title" content="Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now) | Padamjit (Padam) Sandhu">
+  <meta property="og:description" content="Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.">
+  <meta property="og:url" content="https://padamjitsandhu.com/videos/agents-md-context-rot/">
+  <meta property="og:site_name" content="Padamjit (Padam) Sandhu">
+  <meta property="og:image" content="https://i.ytimg.com/vi/cIBNsyCvWE8/hqdefault.jpg">
+  <meta property="og:image:alt" content="Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@sandhp7">
+  <meta name="twitter:creator" content="@sandhp7">
+  <meta name="twitter:title" content="Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)">
+  <meta name="twitter:description" content="Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/cIBNsyCvWE8/hqdefault.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://padamjitsandhu.com/#website",
+      "url": "https://padamjitsandhu.com/",
+      "name": "Padamjit (Padam) Sandhu",
+      "alternateName": [
+        "Padamjit Sandhu",
+        "Padam Sandhu"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://padamjitsandhu.com/#person",
+      "name": "Padamjit Sandhu",
+      "alternateName": [
+        "Padam Sandhu",
+        "Padamjit (Padam) Sandhu"
+      ],
+      "url": "https://padamjitsandhu.com/",
+      "identifier": "https://orcid.org/0009-0007-1494-9638"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://padamjitsandhu.com/videos/agents-md-context-rot/#webpage",
+      "url": "https://padamjitsandhu.com/videos/agents-md-context-rot/",
+      "name": "Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now) | Padamjit (Padam) Sandhu",
+      "dateCreated": "2026-12-26T08:53:00-06:00",
+      "dateModified": "2026-12-26T08:53:00-06:00",
+      "isPartOf": {
+        "@id": "https://padamjitsandhu.com/#website"
+      },
+      "about": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://padamjitsandhu.com/videos/agents-md-context-rot/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://padamjitsandhu.com/videos/agents-md-context-rot/#video"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://padamjitsandhu.com/videos/agents-md-context-rot/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://padamjitsandhu.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Videos",
+          "item": "https://padamjitsandhu.com/videos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AGENTS.md & CLAUDE.md Context Architecture",
+          "item": "https://padamjitsandhu.com/videos/agents-md-context-rot/"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://padamjitsandhu.com/videos/agents-md-context-rot/#video",
+      "name": "Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)",
+      "description": "Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/cIBNsyCvWE8/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/cIBNsyCvWE8/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-26T08:53:00-06:00",
+      "duration": "PT4M10S",
+      "inLanguage": "en",
+      "contentUrl": "https://www.youtube.com/watch?v=cIBNsyCvWE8",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/cIBNsyCvWE8",
+      "author": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "publisher": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "hasPart": [
+        {
+          "@type": "Clip",
+          "name": "The workshop bench buried in sticky notes",
+          "startOffset": 0,
+          "endOffset": 27,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=0"
+        },
+        {
+          "@type": "Clip",
+          "name": "How AGENTS.md and CLAUDE.md quietly bloat",
+          "startOffset": 27,
+          "endOffset": 53,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=27"
+        },
+        {
+          "@type": "Clip",
+          "name": "What context rot does to recall and token cost",
+          "startOffset": 53,
+          "endOffset": 79,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=53"
+        },
+        {
+          "@type": "Clip",
+          "name": "Three habits that bloat repository instruction files",
+          "startOffset": 79,
+          "endOffset": 107,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=79"
+        },
+        {
+          "@type": "Clip",
+          "name": "The 3-layer context stack (Root, Folder, Skills)",
+          "startOffset": 107,
+          "endOffset": 138,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=107"
+        },
+        {
+          "@type": "Clip",
+          "name": "Keeping AGENTS.md and CLAUDE.md in sync",
+          "startOffset": 138,
+          "endOffset": 160,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=138"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why deterministic linters beat prose rules",
+          "startOffset": 160,
+          "endOffset": 190,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=160"
+        },
+        {
+          "@type": "Clip",
+          "name": "Measuring whether your rules file actually helps",
+          "startOffset": 190,
+          "endOffset": 212,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=190"
+        },
+        {
+          "@type": "Clip",
+          "name": "A quick cleanup audit for your repo",
+          "startOffset": 212,
+          "endOffset": 230,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=212"
+        },
+        {
+          "@type": "Clip",
+          "name": "Clearing the bench for sharper coding agents",
+          "startOffset": 230,
+          "endOffset": 250,
+          "url": "https://www.youtube.com/watch?v=cIBNsyCvWE8&t=230"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">PS</span>
+        <span>Padamjit Sandhu</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/about/">About</a>
+        <a href="/research/">Research</a>
+        <a href="/writing/">Writing</a>
+        <a href="/videos/" aria-current="page">Videos</a>
+        <a href="/projects/">Projects</a>
+        <a href="/speaking/">Speaking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/videos/">Videos</a></li>
+        <li aria-current="page">AGENTS.md &amp; CLAUDE.md Context Architecture</li>
+      </ol>
+    </nav>
+
+    <header class="page-header">
+      <h1>Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)</h1>
+      <p class="page-lead">By Padamjit (Padam) Sandhu &middot; 4:10 &middot; <a href="https://www.youtube.com/watch?v=cIBNsyCvWE8">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdy7iE8v2q8M">Full 5-video series</a></p>
+    </header>
+
+    <section class="section" aria-label="Video player" style="margin-top: 1.75rem;">
+      <figure class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/cIBNsyCvWE8"
+            title="Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <figcaption class="video-caption">
+          <p class="ledger-desc ledger-desc-ink">Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="overview-heading">
+      <div class="section-head">
+        <h2 id="overview-heading">About this walkthrough</h2>
+        <a class="section-link" href="https://github.com/PadamSandhu/fintech-agent-skills">GitHub: fintech-agent-skills repository</a>
+      </div>
+      <div class="prose-block">
+        <p>It is easy to add more and more information and fixes for issues encountered when developing with the various AI code-generating tools, so that AGENTS.md, CLAUDE.md and similar files can readily exceed 1,000 lines. As well as making it hard to remember all the relevant instructions applicable to a particular task, this will significantly increase the number, and hence cost, of tokens consumed. Padamjit Sandhu describes how he has factored out much of this information into 3 levels, and added additional linting. The first level applies generally to all code in the repo; the second to all code under a given directory; and the third to specific tasks to be performed by an Agent. Much of the linting previously specified in AGENTS.md is now performed by ESLint and the TypeScript compiler. He then considers whether each instruction and lint rule is beneficial. Based on code in github.com/padamsandhu/fintech-agent-skills and his IEEE IDCIoT 2026 paper. Opinions are his, not PayPal&#x27;s.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="chapters-heading">
+      <div class="section-head">
+        <h2 id="chapters-heading">Chapters</h2>
+        <a class="section-link" href="https://www.youtube.com/watch?v=cIBNsyCvWE8">Open with captions on YouTube</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=0">0:00</a></div>
+          <div class="ledger-body"><span class="ledger-title">The workshop bench buried in sticky notes</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=27">0:27</a></div>
+          <div class="ledger-body"><span class="ledger-title">How AGENTS.md and CLAUDE.md quietly bloat</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=53">0:53</a></div>
+          <div class="ledger-body"><span class="ledger-title">What context rot does to recall and token cost</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=79">1:19</a></div>
+          <div class="ledger-body"><span class="ledger-title">Three habits that bloat repository instruction files</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=107">1:47</a></div>
+          <div class="ledger-body"><span class="ledger-title">The 3-layer context stack (Root, Folder, Skills)</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=138">2:18</a></div>
+          <div class="ledger-body"><span class="ledger-title">Keeping AGENTS.md and CLAUDE.md in sync</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=160">2:40</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why deterministic linters beat prose rules</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=190">3:10</a></div>
+          <div class="ledger-body"><span class="ledger-title">Measuring whether your rules file actually helps</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=212">3:32</a></div>
+          <div class="ledger-body"><span class="ledger-title">A quick cleanup audit for your repo</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=cIBNsyCvWE8&amp;t=230">3:50</a></div>
+          <div class="ledger-body"><span class="ledger-title">Clearing the bench for sharper coding agents</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="more-videos-heading">
+      <div class="section-head">
+        <h2 id="more-videos-heading">More videos in this series</h2>
+        <a class="section-link" href="/videos/">All 5 video explainers</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key">3:48<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/mcp-server-design-system/">Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:09<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/oauth-ai-agents/">Why OAuth Breaks for AI Agents (And What Replaces It)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:21<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/beyond-vibe-coding-parity-harness/">Beyond Vibe Coding: The 6-Check Harness for Real Production</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the reasons why vibe coding won&#x27;t work against most current, live web applications, and demonstrates a Plan-Execute-Verify set of agents, with 6 checks to give deterministic parity over live code.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:07<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/ai-ui-benchmark-screenshot-to-code/">Why AI Coding Agents Break Real UIs (And How to Benchmark)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Padamjit (Padam) Sandhu. Personal website; opinions expressed here are my own. Updated December 26, 2026.</div>
+      <div class="footer-links">
+        <a href="/feed.xml">Atom feed</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="mailto:sandhp7@gmail.com">Email</a>
+        <a href="https://calendly.com/sandhp7">Calendly</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

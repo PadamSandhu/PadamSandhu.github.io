@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Padamjit (Padam) Sandhu">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+  <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/atom+xml" title="Padamjit (Padam) Sandhu" href="https://padamjitsandhu.com/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+  <title>Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It) | Padamjit (Padam) Sandhu</title>
+  <meta name="description" content="Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.">
+  <link rel="canonical" href="https://padamjitsandhu.com/videos/mcp-server-design-system/">
+
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="video.other">
+  <meta property="og:title" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It) | Padamjit (Padam) Sandhu">
+  <meta property="og:description" content="Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.">
+  <meta property="og:url" content="https://padamjitsandhu.com/videos/mcp-server-design-system/">
+  <meta property="og:site_name" content="Padamjit (Padam) Sandhu">
+  <meta property="og:image" content="https://i.ytimg.com/vi/n5twla97J48/hqdefault.jpg">
+  <meta property="og:image:alt" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@sandhp7">
+  <meta name="twitter:creator" content="@sandhp7">
+  <meta name="twitter:title" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)">
+  <meta name="twitter:description" content="Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/n5twla97J48/hqdefault.jpg">
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://padamjitsandhu.com/#website",
+      "url": "https://padamjitsandhu.com/",
+      "name": "Padamjit (Padam) Sandhu",
+      "alternateName": [
+        "Padamjit Sandhu",
+        "Padam Sandhu"
+      ],
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://padamjitsandhu.com/#person",
+      "name": "Padamjit Sandhu",
+      "alternateName": [
+        "Padam Sandhu",
+        "Padamjit (Padam) Sandhu"
+      ],
+      "url": "https://padamjitsandhu.com/",
+      "identifier": "https://orcid.org/0009-0007-1494-9638"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://padamjitsandhu.com/videos/mcp-server-design-system/#webpage",
+      "url": "https://padamjitsandhu.com/videos/mcp-server-design-system/",
+      "name": "Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It) | Padamjit (Padam) Sandhu",
+      "dateCreated": "2026-12-26T08:42:00-06:00",
+      "dateModified": "2026-12-26T08:42:00-06:00",
+      "isPartOf": {
+        "@id": "https://padamjitsandhu.com/#website"
+      },
+      "about": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://padamjitsandhu.com/videos/mcp-server-design-system/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://padamjitsandhu.com/videos/mcp-server-design-system/#video"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://padamjitsandhu.com/videos/mcp-server-design-system/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://padamjitsandhu.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Videos",
+          "item": "https://padamjitsandhu.com/videos/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "MCP Server for Design Systems",
+          "item": "https://padamjitsandhu.com/videos/mcp-server-design-system/"
+        }
+      ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://padamjitsandhu.com/videos/mcp-server-design-system/#video",
+      "name": "Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)",
+      "description": "Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead 'hallucinate' others, and how an MCP can remove most or all of these spurious props.",
+      "thumbnailUrl": [
+        "https://i.ytimg.com/vi/n5twla97J48/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/n5twla97J48/hqdefault.jpg"
+      ],
+      "uploadDate": "2026-12-26T08:42:00-06:00",
+      "duration": "PT3M48S",
+      "inLanguage": "en",
+      "contentUrl": "https://www.youtube.com/watch?v=n5twla97J48",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/n5twla97J48",
+      "author": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "publisher": {
+        "@id": "https://padamjitsandhu.com/#person"
+      },
+      "hasPart": [
+        {
+          "@type": "Clip",
+          "name": "The five-inch kitchen binder problem",
+          "startOffset": 0,
+          "endOffset": 31,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=0"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why Markdown docs fail on the first compile",
+          "startOffset": 31,
+          "endOffset": 49,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=31"
+        },
+        {
+          "@type": "Clip",
+          "name": "Why adding more rules makes output worse",
+          "startOffset": 49,
+          "endOffset": 61,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=49"
+        },
+        {
+          "@type": "Clip",
+          "name": "The giant catalog problem and lost-in-the-middle recall",
+          "startOffset": 61,
+          "endOffset": 82,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=61"
+        },
+        {
+          "@type": "Clip",
+          "name": "Version drift and training-prior guesses",
+          "startOffset": 82,
+          "endOffset": 104,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=82"
+        },
+        {
+          "@type": "Clip",
+          "name": "Querying live build artifacts through an MCP server",
+          "startOffset": 104,
+          "endOffset": 131,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=104"
+        },
+        {
+          "@type": "Clip",
+          "name": "Keeping tool responses small and structured",
+          "startOffset": 131,
+          "endOffset": 142,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=131"
+        },
+        {
+          "@type": "Clip",
+          "name": "Encoding exact props, ARIA, deprecations, and blocked pairs",
+          "startOffset": 142,
+          "endOffset": 155,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=142"
+        },
+        {
+          "@type": "Clip",
+          "name": "Automatic validation before code review",
+          "startOffset": 155,
+          "endOffset": 171,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=155"
+        },
+        {
+          "@type": "Clip",
+          "name": "When to skip an MCP server and when it pays off",
+          "startOffset": 171,
+          "endOffset": 198,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=171"
+        },
+        {
+          "@type": "Clip",
+          "name": "How to try this on your own codebase",
+          "startOffset": 198,
+          "endOffset": 211,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=198"
+        },
+        {
+          "@type": "Clip",
+          "name": "Putting live ingredients on the prep rail",
+          "startOffset": 211,
+          "endOffset": 228,
+          "url": "https://www.youtube.com/watch?v=n5twla97J48&t=211"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">PS</span>
+        <span>Padamjit Sandhu</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/about/">About</a>
+        <a href="/research/">Research</a>
+        <a href="/writing/">Writing</a>
+        <a href="/videos/" aria-current="page">Videos</a>
+        <a href="/projects/">Projects</a>
+        <a href="/speaking/">Speaking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/videos/">Videos</a></li>
+        <li aria-current="page">MCP Server for Design Systems</li>
+      </ol>
+    </nav>
+
+    <header class="page-header">
+      <h1>Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)</h1>
+      <p class="page-lead">By Padamjit (Padam) Sandhu &middot; 3:48 &middot; <a href="https://www.youtube.com/watch?v=n5twla97J48">Watch on YouTube</a> &middot; <a href="https://www.youtube.com/playlist?list=PLdy7iE8v2q8M">Full 5-video series</a></p>
+    </header>
+
+    <section class="section" aria-label="Video player" style="margin-top: 1.75rem;">
+      <figure class="video-card">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/n5twla97J48"
+            title="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <figcaption class="video-caption">
+          <p class="ledger-desc ledger-desc-ink">Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.</p>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="overview-heading">
+      <div class="section-head">
+        <h2 id="overview-heading">About this walkthrough</h2>
+        <a class="section-link" href="https://developer.paypal.com/community/blog/stopgivingaimoredocumentation/">PayPal Developer Blog: Stop Giving AI More Documentation. Give It an API.</a>
+      </div>
+      <div class="prose-block">
+        <p>If fed many thousands of lines describing all aspects and variants of a set of components, an AI is unlikely to remember all relevant details applying to any one component, and so fall back on knowledge acquired during prior training. Padamjit Sandhu describes this and other effects, and shows how an MCP returning concise information, and performing various checks, can help. He considers whether and when it may be beneficial to implement an MCP. This is based on his blog post of July 2026 on the PayPal Developer Blog, &quot;Stop Giving AI More Documentation. Give It an API&quot;, and on papers at IEEE conferences during 2026. These are all his personal opinions.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="chapters-heading">
+      <div class="section-head">
+        <h2 id="chapters-heading">Chapters</h2>
+        <a class="section-link" href="https://www.youtube.com/watch?v=n5twla97J48">Open with captions on YouTube</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=0">0:00</a></div>
+          <div class="ledger-body"><span class="ledger-title">The five-inch kitchen binder problem</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=31">0:31</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why Markdown docs fail on the first compile</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=49">0:49</a></div>
+          <div class="ledger-body"><span class="ledger-title">Why adding more rules makes output worse</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=61">1:01</a></div>
+          <div class="ledger-body"><span class="ledger-title">The giant catalog problem and lost-in-the-middle recall</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=82">1:22</a></div>
+          <div class="ledger-body"><span class="ledger-title">Version drift and training-prior guesses</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=104">1:44</a></div>
+          <div class="ledger-body"><span class="ledger-title">Querying live build artifacts through an MCP server</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=131">2:11</a></div>
+          <div class="ledger-body"><span class="ledger-title">Keeping tool responses small and structured</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=142">2:22</a></div>
+          <div class="ledger-body"><span class="ledger-title">Encoding exact props, ARIA, deprecations, and blocked pairs</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=155">2:35</a></div>
+          <div class="ledger-body"><span class="ledger-title">Automatic validation before code review</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=171">2:51</a></div>
+          <div class="ledger-body"><span class="ledger-title">When to skip an MCP server and when it pays off</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=198">3:18</a></div>
+          <div class="ledger-body"><span class="ledger-title">How to try this on your own codebase</span></div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key"><a href="https://www.youtube.com/watch?v=n5twla97J48&amp;t=211">3:31</a></div>
+          <div class="ledger-body"><span class="ledger-title">Putting live ingredients on the prep rail</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="more-videos-heading">
+      <div class="section-head">
+        <h2 id="more-videos-heading">More videos in this series</h2>
+        <a class="section-link" href="/videos/">All 5 video explainers</a>
+      </div>
+      <ul class="ledger">
+        <li class="ledger-row">
+          <div class="ledger-key">4:09<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/oauth-ai-agents/">Why OAuth Breaks for AI Agents (And What Replaces It)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:21<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/beyond-vibe-coding-parity-harness/">Beyond Vibe Coding: The 6-Check Harness for Real Production</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the reasons why vibe coding won&#x27;t work against most current, live web applications, and demonstrates a Plan-Execute-Verify set of agents, with 6 checks to give deterministic parity over live code.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:10<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/agents-md-context-rot/">Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some of the problems with long AGENTS.md and CLAUDE.md files, and a solution using 3 levels of context and further linting.</p>
+          </div>
+        </li>
+        <li class="ledger-row">
+          <div class="ledger-key">4:07<span class="ledger-key-sub">YouTube explainer</span></div>
+          <div class="ledger-body">
+            <span class="ledger-title"><a href="/videos/ai-ui-benchmark-screenshot-to-code/">Why AI Coding Agents Break Real UIs (And How to Benchmark)</a></span>
+            <p class="ledger-desc">Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>Padamjit (Padam) Sandhu. Personal website; opinions expressed here are my own. Updated December 26, 2026.</div>
+      <div class="footer-links">
+        <a href="/feed.xml">Atom feed</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="mailto:sandhp7@gmail.com">Email</a>
+        <a href="https://calendly.com/sandhp7">Calendly</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -7,6 +7,7 @@
 - [About](https://padamjitsandhu.com/about/): Full biography, career timeline, education, name disambiguation, and verified profiles
 - [Research](https://padamjitsandhu.com/research/): Peer-reviewed IEEE conference papers, book reviews, peer review and judging, open standards, and regulatory consultations
 - [Writing](https://padamjitsandhu.com/writing/): PayPal Developer Blog articles, Bootcamp essay, press interviews, commentary, and developer writing profiles
+- [Videos](https://padamjitsandhu.com/videos/): Five-part YouTube engineering explainer series with dedicated Watch Pages and chapters
 - [Projects](https://padamjitsandhu.com/projects/): Flagship open-source repositories on GitHub
 - [Speaking & Press Kit](https://padamjitsandhu.com/speaking/): Speaking topics, ready-to-use bios, approved photos, and booking details
 - [Atom Feed](https://padamjitsandhu.com/feed.xml): Syndicated feed of published papers, articles, and interviews
@@ -46,7 +47,12 @@
 - [A Review of Screenshot-to-Code Generation Systems](https://doi.org/10.1109/iccces62661.2026.11436626): First author, IEEE ICCCES 2026 (Jan 2026)
 
 ## Articles, Videos & Interviews
-- [Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)](https://youtu.be/py_UojU7ajM): Engineering explainer video on YouTube (`@PadamSandhu`), Dec 2026
+- [AI Agent Systems Engineering YouTube Playlist](https://www.youtube.com/playlist?list=PLdy7iE8v2q8M): Full 5-video engineering series on YouTube (`@PadamSandhu`) and [padamjitsandhu.com/videos/](https://padamjitsandhu.com/videos/), Dec 2026
+- [Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)](https://youtu.be/n5twla97J48): YouTube explainer ([Watch Page](https://padamjitsandhu.com/videos/mcp-server-design-system/)), Dec 2026
+- [Why OAuth Breaks for AI Agents (And What Replaces It)](https://youtu.be/zaPccVZzvqM): YouTube explainer ([Watch Page](https://padamjitsandhu.com/videos/oauth-ai-agents/)), Dec 2026
+- [Beyond Vibe Coding: The 6-Check Harness for Real Production](https://youtu.be/WCS4r7g3IAQ): YouTube explainer ([Watch Page](https://padamjitsandhu.com/videos/beyond-vibe-coding-parity-harness/)), Dec 2026
+- [Your AGENTS.md Is Hurting Your Coding Agent (Fix This Now)](https://youtu.be/cIBNsyCvWE8): YouTube explainer ([Watch Page](https://padamjitsandhu.com/videos/agents-md-context-rot/)), Dec 2026
+- [Why AI Coding Agents Break Real UIs (And How to Benchmark)](https://youtu.be/eT0I7wDe-lI): YouTube explainer ([Watch Page](https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/)), Dec 2026
 - [A week to staging: modernizing a legacy application with a coordinated agent workflow](https://developer.paypal.com/community/blog/Rebuilding-your-entire-product-in-a-week/): PayPal Developer Blog, Dec 2026
 - [Consent screens for AI agents](https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948): Bootcamp, Dec 2026
 - [Why seamless payments are critical to unattended retail's future](https://www.kioskmarketplace.com/articles/why-seamless-payments-are-critical-to-unattended-retails-future/): Interview in Kiosk Marketplace & Vending Times, Nov 2026
