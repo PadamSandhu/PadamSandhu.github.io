@@ -1,4 +1,63 @@
+# Official robots.txt for https://padamjitsandhu.com/
+# Padamjit (Padam) Sandhu welcomes search indexing, AI search citations, and AI model ingestion.
+# LLMs context: https://padamjitsandhu.com/llms.txt
+# Full single-file context: https://padamjitsandhu.com/llms-full.txt
+# AI catalog: https://padamjitsandhu.com/.well-known/ai-catalog.json
+
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+# OpenAI / ChatGPT (search discovery, user retrieval, model training)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic / Claude (search discovery, user retrieval, model training)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google / Gemini (Google Search, AI Overviews, Gemini training and grounding)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity, Bing / Copilot, Apple, Meta
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-webindexer
+Allow: /
+
+User-agent: meta-externalagent
 Allow: /
 
 Sitemap: https://padamjitsandhu.com/sitemap.xml

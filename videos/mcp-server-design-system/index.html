@@ -4,36 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <title>Why AI Coding Agents Ignore Your Docs | Padam Sandhu</title>
+  <meta name="description" content="Padamjit (Padam) Sandhu explains why long Markdown docs make coding agents hallucinate props and how a scoped MCP server fixes compile errors.">
   <meta name="author" content="Padamjit (Padam) Sandhu">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://padamjitsandhu.com/videos/mcp-server-design-system/">
   <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="alternate" type="application/atom+xml" title="Padamjit (Padam) Sandhu" href="https://padamjitsandhu.com/feed.xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
-  <link rel="stylesheet" href="/assets/style.css">
-  <title>Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It) | Padamjit (Padam) Sandhu</title>
-  <meta name="description" content="Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.">
-  <link rel="canonical" href="https://padamjitsandhu.com/videos/mcp-server-design-system/">
+  <link rel="alternate" type="text/markdown" title="Markdown version" href="https://padamjitsandhu.com/videos/index.md">
+  <link rel="alternate" type="text/plain" title="LLMs Context" href="https://padamjitsandhu.com/llms.txt">
+  <link rel="ai-catalog" href="https://padamjitsandhu.com/.well-known/ai-catalog.json">
 
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="video.other">
-  <meta property="og:title" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It) | Padamjit (Padam) Sandhu">
-  <meta property="og:description" content="Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.">
+  <meta property="og:title" content="Why AI Coding Agents Ignore Your Docs | Padam Sandhu">
+  <meta property="og:description" content="Padamjit (Padam) Sandhu explains why long Markdown docs make coding agents hallucinate props and how a scoped MCP server fixes compile errors.">
   <meta property="og:url" content="https://padamjitsandhu.com/videos/mcp-server-design-system/">
   <meta property="og:site_name" content="Padamjit (Padam) Sandhu">
-  <meta property="og:image" content="https://i.ytimg.com/vi/n5twla97J48/hqdefault.jpg">
+  <meta property="og:image" content="https://i.ytimg.com/vi/n5twla97J48/maxresdefault.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
   <meta property="og:image:alt" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@sandhp7">
   <meta name="twitter:creator" content="@sandhp7">
   <meta name="twitter:title" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)">
-  <meta name="twitter:description" content="Padamjit (Padam) Sandhu describes some reasons why AI-based coding assistants will fail to correctly infer all props from lengthy Markdown documentation, and instead &#x27;hallucinate&#x27; others, and how an MCP can remove most or all of these spurious props.">
-  <meta name="twitter:image" content="https://i.ytimg.com/vi/n5twla97J48/hqdefault.jpg">
+  <meta name="twitter:description" content="Padamjit (Padam) Sandhu explains why long Markdown docs make coding agents hallucinate props and how a scoped MCP server fixes compile errors.">
+  <meta name="twitter:image" content="https://i.ytimg.com/vi/n5twla97J48/maxresdefault.jpg">
+  <meta name="twitter:image:alt" content="Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It)">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
 
   <script type="application/ld+json">
 {
@@ -65,7 +73,7 @@
       "@type": "WebPage",
       "@id": "https://padamjitsandhu.com/videos/mcp-server-design-system/#webpage",
       "url": "https://padamjitsandhu.com/videos/mcp-server-design-system/",
-      "name": "Why AI Coding Agents Ignore Your Docs (And How MCP Fixes It) | Padamjit (Padam) Sandhu",
+      "name": "Why AI Coding Agents Ignore Your Docs | Padam Sandhu",
       "dateCreated": "2026-12-26T08:42:00-06:00",
       "dateModified": "2026-12-26T08:42:00-06:00",
       "isPartOf": {
@@ -376,10 +384,11 @@
     <div class="container footer-inner">
       <div>Padamjit (Padam) Sandhu. Personal website; opinions expressed here are my own. Updated December 26, 2026.</div>
       <div class="footer-links">
-        <a href="/feed.xml">Atom feed</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
         <a href="/llms.txt">llms.txt</a>
-        <a href="mailto:sandhp7@gmail.com">Email</a>
-        <a href="https://calendly.com/sandhp7">Calendly</a>
+        <a href="/llms-full.txt">llms-full.txt</a>
+        <a href="/feed.xml">Atom feed</a>
       </div>
     </div>
   </footer>

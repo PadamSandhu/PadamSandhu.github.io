@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "entity": {
+    "name": "Padamjit (Padam) Sandhu",
+    "alternate_names": [
+      "Padamjit Sandhu",
+      "Padam Sandhu"
+    ],
+    "role": "Senior Software Engineer at PayPal (personal site, individual capacity)",
+    "location": "Chicago, Illinois, United States",
+    "url": "https://padamjitsandhu.com/",
+    "orcid": "https://orcid.org/0009-0007-1494-9638",
+    "contact_email": "sandhp7@gmail.com",
+    "booking_url": "https://calendly.com/sandhp7"
+  },
+  "resources": [
+    {
+      "type": "llms-txt",
+      "url": "https://padamjitsandhu.com/llms.txt",
+      "media_type": "text/plain"
+    },
+    {
+      "type": "llms-full-txt",
+      "url": "https://padamjitsandhu.com/llms-full.txt",
+      "media_type": "text/plain"
+    },
+    {
+      "type": "sitemap",
+      "url": "https://padamjitsandhu.com/sitemap.xml",
+      "media_type": "application/xml"
+    },
+    {
+      "type": "video-sitemap",
+      "url": "https://padamjitsandhu.com/video-sitemap.xml",
+      "media_type": "application/xml"
+    },
+    {
+      "type": "atom-feed",
+      "url": "https://padamjitsandhu.com/feed.xml",
+      "media_type": "application/atom+xml"
+    },
+    {
+      "type": "markdown-home",
+      "url": "https://padamjitsandhu.com/index.md",
+      "media_type": "text/markdown"
+    },
+    {
+      "type": "markdown-videos",
+      "url": "https://padamjitsandhu.com/videos/index.md",
+      "media_type": "text/markdown"
+    },
+    {
+      "type": "youtube-playlist",
+      "url": "https://www.youtube.com/playlist?list=PLdy7iE8v2q8M",
+      "media_type": "text/html"
+    }
+  ]
+}
