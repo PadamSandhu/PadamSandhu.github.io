@@ -27,27 +27,27 @@ Chapters:
 - 3:18 How to try this on your own codebase
 - 3:31 Putting live ingredients on the prep rail
 
-### Why OAuth Breaks for AI Agents (And What Replaces It)
-- YouTube: https://youtu.be/zaPccVZzvqM
-- Watch Page: https://padamjitsandhu.com/videos/oauth-ai-agents/
-- Duration: 4:09
-- Primary reference: Bootcamp: Consent screens for AI agents (https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948)
+### Why AI Coding Agents Break Real UIs (And How to Benchmark)
+- YouTube: https://youtu.be/eT0I7wDe-lI
+- Watch Page: https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/
+- Duration: 4:07
+- Primary reference: IEEE ICCCES 2026: A Review of Screenshot-to-Code Generation Systems (https://doi.org/10.1109/iccces62661.2026.11436626)
 
-Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.
+Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.
 
-Conventional OAuth relies on the user clicking 'Allow' at an appropriate prompt. So if an agent acts on behalf of the user to make, perhaps, tens or hundreds of calls to other services, it will typically be granted quite broad scope, and may receive long-lived Refresh Tokens. This talk, aimed at back-end developers and others with an interest in security and FinTech, covers Indirect Prompt Injection; the inadequacy of 'click to approve' dialogs; checking Mandates at an API Gateway; distinguishing between the identities of the user and their agent; and revoking Mandates. It builds on material in a recent blog post on Consent screens for payment agents acting autonomously, and on work in OpenID Foundation and Kantara. The opinions expressed are Padamjit's, and not those of his employer, PayPal.
+There are many deficiencies in the UI produced by applying various vision-based models to a screenshot of a design, which simple measures of pixel correspondence will not detect. These include hard-coded widths, incorrect and incomplete tab sequences, lack of appropriate ARIA attributes and values, and colors differing from the design. Padamjit describes a range of tests to apply along 4 dimensions, running in a Render-Inspect-Repair cycle, all headless, including Axe tests for accessibility, and checking correspondence to design tokens. He advocates at least 3 sets of tests to pass in CI. Based on material in his IEEE ICCCES 2026 paper. Opinions are those of the author, not PayPal.
 
 Chapters:
-- 0:00 The master keycard problem
-- 0:25 Why OAuth bearer tokens fail for autonomous AI agents
-- 0:58 Broad scopes and long-lived refresh tokens
-- 1:25 The confused deputy problem in agent context windows
-- 1:49 Why confirmation pop-ups fail after a few minutes
-- 2:07 Task-scoped mandates enforced at the API gateway
-- 2:35 Separating user identity from cryptographic agent identity
-- 2:58 Instant revocation and when standard OAuth is still enough
-- 3:28 Three changes before giving an agent write access
-- 3:45 Designing locks that never trust a broad key
+- 0:00 The movie-set storefront illusion
+- 0:28 Why fast Figma-to-React code breaks on resize
+- 0:51 Why pixel overlap and SSIM benchmarks mislead teams
+- 1:18 Four recurring defects in AI UI generation
+- 1:49 The 4-axis UI evaluation rubric
+- 2:22 Why one-shot image-to-JSX leaves models flying blind
+- 2:42 The closed Render-Inspect-Repair browser loop
+- 3:08 Grounding UI generation in live design tokens
+- 3:22 Three CI gates before merging AI-generated UI
+- 3:43 Building real framing behind the paint
 
 ### Beyond Vibe Coding: The 6-Check Harness for Real Production
 - YouTube: https://youtu.be/WCS4r7g3IAQ
@@ -93,24 +93,24 @@ Chapters:
 - 3:32 A quick cleanup audit for your repo
 - 3:50 Clearing the bench for sharper coding agents
 
-### Why AI Coding Agents Break Real UIs (And How to Benchmark)
-- YouTube: https://youtu.be/eT0I7wDe-lI
-- Watch Page: https://padamjitsandhu.com/videos/ai-ui-benchmark-screenshot-to-code/
-- Duration: 4:07
-- Primary reference: IEEE ICCCES 2026: A Review of Screenshot-to-Code Generation Systems (https://doi.org/10.1109/iccces62661.2026.11436626)
+### Why OAuth Breaks for AI Agents (And What Replaces It)
+- YouTube: https://youtu.be/zaPccVZzvqM
+- Watch Page: https://padamjitsandhu.com/videos/oauth-ai-agents/
+- Duration: 4:09
+- Primary reference: Bootcamp: Consent screens for AI agents (https://medium.com/design-bootcamp/consent-screens-for-ai-agents-4adcd1363948)
 
-Padamjit (Padam) Sandhu describes some failures of current Figma to React code generation from screenshots, the limitations of using SSIM as a measure of success, and other ways to assess the quality of the generated UI.
+Padamjit (Padam) Sandhu describes some problems with using conventional OAuth Bearer Tokens with autonomous agents, one form of Indirect Prompt Injection, and the use of task-specific Mandates instead of general-purpose keys.
 
-There are many deficiencies in the UI produced by applying various vision-based models to a screenshot of a design, which simple measures of pixel correspondence will not detect. These include hard-coded widths, incorrect and incomplete tab sequences, lack of appropriate ARIA attributes and values, and colors differing from the design. Padamjit describes a range of tests to apply along 4 dimensions, running in a Render-Inspect-Repair cycle, all headless, including Axe tests for accessibility, and checking correspondence to design tokens. He advocates at least 3 sets of tests to pass in CI. Based on material in his IEEE ICCCES 2026 paper. Opinions are those of the author, not PayPal.
+Conventional OAuth relies on the user clicking 'Allow' at an appropriate prompt. So if an agent acts on behalf of the user to make, perhaps, tens or hundreds of calls to other services, it will typically be granted quite broad scope, and may receive long-lived Refresh Tokens. This talk, aimed at back-end developers and others with an interest in security and FinTech, covers Indirect Prompt Injection; the inadequacy of 'click to approve' dialogs; checking Mandates at an API Gateway; distinguishing between the identities of the user and their agent; and revoking Mandates. It builds on material in a recent blog post on Consent screens for payment agents acting autonomously, and on work in OpenID Foundation and Kantara. The opinions expressed are Padamjit's, and not those of his employer, PayPal.
 
 Chapters:
-- 0:00 The movie-set storefront illusion
-- 0:28 Why fast Figma-to-React code breaks on resize
-- 0:51 Why pixel overlap and SSIM benchmarks mislead teams
-- 1:18 Four recurring defects in AI UI generation
-- 1:49 The 4-axis UI evaluation rubric
-- 2:22 Why one-shot image-to-JSX leaves models flying blind
-- 2:42 The closed Render-Inspect-Repair browser loop
-- 3:08 Grounding UI generation in live design tokens
-- 3:22 Three CI gates before merging AI-generated UI
-- 3:43 Building real framing behind the paint
+- 0:00 The master keycard problem
+- 0:25 Why OAuth bearer tokens fail for autonomous AI agents
+- 0:58 Broad scopes and long-lived refresh tokens
+- 1:25 The confused deputy problem in agent context windows
+- 1:49 Why confirmation pop-ups fail after a few minutes
+- 2:07 Task-scoped mandates enforced at the API gateway
+- 2:35 Separating user identity from cryptographic agent identity
+- 2:58 Instant revocation and when standard OAuth is still enough
+- 3:28 Three changes before giving an agent write access
+- 3:45 Designing locks that never trust a broad key
