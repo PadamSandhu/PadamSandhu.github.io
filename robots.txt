@@ -5,7 +5,6 @@
 # ARD manifest: https://padamjitsandhu.com/.well-known/ard.json
 
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 
 # OpenAI / ChatGPT (search discovery, user retrieval, model training)
@@ -62,4 +61,3 @@ Allow: /
 
 Sitemap: https://padamjitsandhu.com/sitemap.xml
 Sitemap: https://padamjitsandhu.com/video-sitemap.xml
-Agentmap: https://padamjitsandhu.com/.well-known/ard.json
